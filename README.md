@@ -71,7 +71,15 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 ---
 
+#### Software Engineering
+
+---
+
 #### Network
+
+---
+
+#### Security
 
 ---
 
@@ -79,7 +87,19 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 ---
 
+#### Linux
+
+---
+
+#### Computer Architecture
+
+---
+
 #### Data Structure
+
+---
+
+#### Algorithm
 
 ---
 
@@ -92,3 +112,11 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 ---
 
 #### Mathematics
+
+---
+
+#### Tools
+
+---
+
+#### Certification
