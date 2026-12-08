@@ -77,6 +77,8 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 #### Network
 
+- [브라우저에 주소를 입력하면 일어나는 일](Network/http/browser-request-flow.md)
+
 ---
 
 #### Security
