@@ -79,6 +79,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 - [브라우저에 주소를 입력하면 일어나는 일](Network/http/browser-request-flow.md)
 - [네트워크의 기초](Network/basics/network-basics.md)
+- [OSI 7계층과 TCP/IP 4계층](Network/basics/osi-7-tcp-ip-4.md)
 
 ---
 
