@@ -1,4 +1,4 @@
-# TIL — Backend · Infra Study
+# TIL — Engineering Notes
 
 > 공부한 기술을 계속 더하고 고쳐 나가는 나의 기술 저장소다.
 
