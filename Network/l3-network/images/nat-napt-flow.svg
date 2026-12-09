@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 24 1000 446" width="1000" height="446" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#1f2328"/>
+</marker>
+<marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M0,0 L10,5 L0,10 z" fill="#57606a"/>
+</marker>
+</defs>
+<rect x="0" y="24" width="1000" height="446" fill="#ffffff"/>
+
+<!-- 사설 네트워크 -->
+<rect x="16" y="40" width="372" height="290" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="30" y="66" font-size="15" font-weight="700" fill="#1e40af">사설 네트워크 10.0.1.0/24</text>
+
+<!-- 인터넷 -->
+<rect x="612" y="40" width="372" height="290" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+<text x="626" y="66" font-size="15" font-weight="700" fill="#9a3412">인터넷</text>
+
+<!-- 공유기 -->
+<rect x="404" y="40" width="192" height="290" rx="8" fill="#ffffff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="500" y="66" font-size="16" font-weight="700" text-anchor="middle" fill="#1f2328">공유기 (NAT)</text>
+<text x="500" y="90" font-size="13" text-anchor="middle" fill="#57606a">안쪽 <tspan font-family="Menlo, Consolas, monospace" fill="#1f2328">10.0.1.1</tspan></text>
+<text x="500" y="110" font-size="13" text-anchor="middle" fill="#57606a">바깥쪽 <tspan font-family="Menlo, Consolas, monospace" fill="#1f2328">203.0.113.7</tspan></text>
+<text x="500" y="171" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">① 출발지를 바꾼다</text>
+<text x="500" y="195" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">② 목적지를 되돌린다</text>
+
+<!-- 노트북 A -->
+<rect x="26" y="104" width="108" height="148" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="80" y="174" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">노트북 A</text>
+<text x="80" y="196" font-size="13" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">10.0.1.15</text>
+
+<!-- 서버 -->
+<rect x="856" y="104" width="118" height="148" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="1.5"/>
+<text x="915" y="166" font-size="15" font-weight="700" text-anchor="middle" fill="#1f2328">서버</text>
+<text x="915" y="188" font-size="13" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">198.51.100.20</text>
+<text x="915" y="208" font-size="13" text-anchor="middle" fill="#57606a">포트 443</text>
+
+<!-- 나갈 때 -->
+<line x1="134" y1="166" x2="402" y2="166" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="596" y1="166" x2="854" y2="166" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="152" y="104" width="212" height="52" rx="4" fill="#ffffff" stroke="#57606a"/>
+<text x="164" y="125" font-size="13" fill="#57606a">출발</text>
+<text x="202" y="125" font-size="14" font-family="Menlo, Consolas, monospace" fill="#1f2328">10.0.1.15:50000</text>
+<text x="164" y="146" font-size="13" fill="#57606a">도착</text>
+<text x="202" y="146" font-size="14" font-family="Menlo, Consolas, monospace" fill="#1f2328">198.51.100.20:443</text>
+
+<rect x="626" y="104" width="212" height="52" rx="4" fill="#ffffff" stroke="#57606a"/>
+<rect x="631" y="110" width="202" height="20" rx="3" fill="#fed7aa"/>
+<text x="638" y="125" font-size="13" fill="#7c2d12">출발</text>
+<text x="676" y="125" font-size="14" font-weight="700" font-family="Menlo, Consolas, monospace" fill="#7c2d12">203.0.113.7:40001</text>
+<text x="638" y="146" font-size="13" fill="#57606a">도착</text>
+<text x="676" y="146" font-size="14" font-family="Menlo, Consolas, monospace" fill="#1f2328">198.51.100.20:443</text>
+
+<!-- 돌아올 때 -->
+<line x1="856" y1="190" x2="598" y2="190" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="404" y1="190" x2="136" y2="190" stroke="#1f2328" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+<rect x="626" y="200" width="212" height="52" rx="4" fill="#ffffff" stroke="#57606a"/>
+<text x="638" y="221" font-size="13" fill="#57606a">출발</text>
+<text x="676" y="221" font-size="14" font-family="Menlo, Consolas, monospace" fill="#1f2328">198.51.100.20:443</text>
+<text x="638" y="242" font-size="13" fill="#57606a">도착</text>
+<text x="676" y="242" font-size="14" font-family="Menlo, Consolas, monospace" fill="#1f2328">203.0.113.7:40001</text>
+
+<rect x="152" y="200" width="212" height="52" rx="4" fill="#ffffff" stroke="#57606a"/>
+<text x="164" y="221" font-size="13" fill="#57606a">출발</text>
+<text x="202" y="221" font-size="14" font-family="Menlo, Consolas, monospace" fill="#1f2328">198.51.100.20:443</text>
+<rect x="157" y="227" width="202" height="20" rx="3" fill="#fed7aa"/>
+<text x="164" y="242" font-size="13" fill="#7c2d12">도착</text>
+<text x="202" y="242" font-size="14" font-weight="700" font-family="Menlo, Consolas, monospace" fill="#7c2d12">10.0.1.15:50000</text>
+
+<!-- 노트북 B -->
+<rect x="26" y="272" width="108" height="46" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="80" y="291" font-size="14" font-weight="700" text-anchor="middle" fill="#1f2328">노트북 B</text>
+<text x="80" y="309" font-size="13" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">10.0.1.16</text>
+<line x1="134" y1="297" x2="402" y2="297" stroke="#57606a" stroke-width="1.2" stroke-dasharray="5 4" marker-end="url(#arrow-gray)"/>
+<text x="268" y="289" font-size="13" text-anchor="middle" fill="#57606a">B도 같은 포트 50000으로 나간다</text>
+<text x="268" y="316" font-size="13" text-anchor="middle" fill="#57606a">바깥 포트는 40002를 따로 받는다</text>
+
+<!-- 범례 -->
+<rect x="626" y="287" width="18" height="18" rx="3" fill="#fed7aa"/>
+<text x="652" y="301" font-size="13" fill="#57606a">색칠한 줄: 공유기가 바꿔 적은 값</text>
+
+<!-- 변환 표 -->
+<line x1="500" y1="330" x2="500" y2="372" stroke="#1f2328" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="215" y="362" font-size="14" font-weight="700" fill="#1f2328">변환 표: 공유기가 기억하는 짝</text>
+<rect x="215" y="372" width="570" height="84" fill="#ffffff" stroke="#1f2328"/>
+<rect x="215" y="372" width="570" height="28" fill="#f6f8fa" stroke="#1f2328"/>
+<line x1="215" y1="428" x2="785" y2="428" stroke="#d0d7de"/>
+<line x1="335" y1="372" x2="335" y2="456" stroke="#d0d7de"/>
+<line x1="560" y1="372" x2="560" y2="456" stroke="#d0d7de"/>
+<text x="275" y="391" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">누구의 연결</text>
+<text x="447" y="391" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">안쪽 (사설 IP:포트)</text>
+<text x="672" y="391" font-size="13" font-weight="700" text-anchor="middle" fill="#1f2328">바깥쪽 (공인 IP:포트)</text>
+<text x="275" y="419" font-size="13" text-anchor="middle" fill="#1f2328">노트북 A</text>
+<text x="447" y="419" font-size="14" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">10.0.1.15:50000</text>
+<text x="672" y="419" font-size="14" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">203.0.113.7:40001</text>
+<text x="275" y="447" font-size="13" text-anchor="middle" fill="#1f2328">노트북 B</text>
+<text x="447" y="447" font-size="14" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">10.0.1.16:50000</text>
+<text x="672" y="447" font-size="14" text-anchor="middle" font-family="Menlo, Consolas, monospace" fill="#1f2328">203.0.113.7:40002</text>
+</svg>

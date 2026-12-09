@@ -84,6 +84,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - [ARP](Network/l2-datalink/arp.md)
 - [IP(인터넷 프로토콜)](Network/l3-network/ip.md)
 - [서브넷팅과 슈퍼넷팅, CIDR 표기](Network/l3-network/subnetting-supernetting.md)
+- [NAT와 사설 IP](Network/l3-network/nat.md)
 
 ---
 
