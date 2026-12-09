@@ -82,6 +82,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - [OSI 7계층과 TCP/IP 4계층](Network/basics/osi-7-tcp-ip-4.md)
 - [MAC 주소와 IP 주소: 두 주소가 다 필요한 이유](Network/l2-datalink/mac-ip-address.md)
 - [ARP](Network/l2-datalink/arp.md)
+- [IP(인터넷 프로토콜)](Network/l3-network/ip.md)
 
 ---
 
