@@ -83,6 +83,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - [MAC 주소와 IP 주소: 두 주소가 다 필요한 이유](Network/l2-datalink/mac-ip-address.md)
 - [ARP](Network/l2-datalink/arp.md)
 - [IP(인터넷 프로토콜)](Network/l3-network/ip.md)
+- [서브넷팅과 슈퍼넷팅, CIDR 표기](Network/l3-network/subnetting-supernetting.md)
 
 ---
 

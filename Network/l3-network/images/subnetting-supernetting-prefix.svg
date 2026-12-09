@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="900" height="250" fill="#ffffff"/>
+<text x="40" y="32" font-size="17" font-weight="700" fill="#1f2328">172.16.40.0/23</text>
+<text x="136.0" y="60" font-size="14" text-anchor="middle" fill="#57606a">172</text>
+<text x="340.0" y="60" font-size="14" text-anchor="middle" fill="#57606a">16</text>
+<text x="544.0" y="60" font-size="14" text-anchor="middle" fill="#57606a">40</text>
+<text x="748.0" y="60" font-size="14" text-anchor="middle" fill="#57606a">0</text>
+<rect x="40" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="52.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="64" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="76.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="88" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="100.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="112" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="124.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="136" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="148.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="160" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="172.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="184" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="196.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="208" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="220.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="244" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="256.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="268" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="280.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="292" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="304.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="316" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="328.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="340" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="352.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="364" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="376.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="388" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="400.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="412" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="424.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="448" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="460.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="472" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="484.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="496" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="508.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="520" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="532.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="544" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="556.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">1</text>
+<rect x="568" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="580.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="592" y="70" width="24" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1"/>
+<text x="604.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="616" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="628.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="652" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="664.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="676" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="688.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="700" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="712.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="724" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="736.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="748" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="760.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="772" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="784.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="796" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="808.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<rect x="820" y="70" width="24" height="32" fill="#ffedd5" stroke="#ea580c" stroke-width="1"/>
+<text x="832.0" y="92" font-size="15" text-anchor="middle" font-family="Menlo, monospace" fill="#1f2328">0</text>
+<line x1="616" y1="56" x2="616" y2="132" stroke="#dc2626" stroke-width="3"/>
+<text x="328.0" y="126" font-size="14" text-anchor="middle" fill="#1d4ed8">네트워크 23비트 (같은 네트워크면 모두 같다)</text>
+<text x="730.0" y="126" font-size="14" text-anchor="middle" fill="#c2410c">호스트 9비트 (2⁹ = 512개)</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1f2328"/></marker></defs>
+<line x1="606" y1="172" x2="506" y2="172" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<line x1="626" y1="172" x2="726" y2="172" stroke="#1f2328" stroke-width="2" marker-end="url(#a)"/>
+<text x="606" y="196" font-size="14" text-anchor="end" fill="#1f2328">슈퍼넷팅: 선을 왼쪽으로, 네트워크가 커진다</text>
+<text x="626" y="196" font-size="14" fill="#1f2328">서브넷팅: 선을 오른쪽으로, 잘게 나뉜다</text>
+<text x="40" y="232" font-size="13" fill="#57606a">빨간 선이 프리픽스 길이다. /23은 앞의 23비트가 네트워크라는 뜻이다.</text>
+</svg>
