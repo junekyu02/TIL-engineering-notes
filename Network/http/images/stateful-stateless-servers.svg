@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" width="1060" height="440" role="img" aria-label="Stateful과 Stateless에서 셋째 요청이 다른 서버로 갔을 때의 차이" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1060" height="440" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+<rect x="20" y="16" width="500" height="408" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="40" y="48" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start">Stateful</text>
+<text x="40" y="72" font-size="14" font-weight="400" fill="#475569" text-anchor="start">서버가 앞의 일을 기억한다</text>
+<text x="130" y="104" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">요청</text>
+<text x="415" y="104" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">서버</text>
+<rect x="540" y="16" width="500" height="408" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="560" y="48" font-size="19" font-weight="700" fill="#0f172a" text-anchor="start">Stateless</text>
+<text x="560" y="72" font-size="14" font-weight="400" fill="#475569" text-anchor="start">요청이 필요한 것을 다 들고 온다</text>
+<text x="650" y="104" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">요청</text>
+<text x="935" y="104" font-size="13" font-weight="600" fill="#475569" text-anchor="middle">서버</text>
+<rect x="40" y="120" width="180" height="54" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="130" y="143" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">① 영화 고르기</text>
+<text x="130" y="163" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">영화 A</text>
+<rect x="40" y="200" width="180" height="54" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="130" y="223" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">② 좌석 고르기</text>
+<text x="130" y="243" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">F7</text>
+<rect x="40" y="320" width="180" height="54" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="130" y="343" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">③ 결제하기</text>
+<text x="130" y="363" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">카드</text>
+<rect x="560" y="120" width="180" height="54" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="650" y="143" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">① 영화 고르기</text>
+<text x="650" y="163" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">영화 A</text>
+<rect x="560" y="200" width="180" height="54" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="650" y="223" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">② 좌석 고르기</text>
+<text x="650" y="243" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">영화 A, F7</text>
+<rect x="560" y="320" width="180" height="54" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="650" y="343" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">③ 결제하기</text>
+<text x="650" y="363" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">영화 A, F7, 카드</text>
+<rect x="325" y="120" width="180" height="134" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="415" y="146" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">서버 1</text>
+<text x="415" y="170" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">기억하는 것</text>
+<text x="415" y="191" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">영화 A, 좌석 F7</text>
+<rect x="325" y="300" width="180" height="94" rx="6" fill="#fee2e2" stroke="#94a3b8"/>
+<text x="415" y="326" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">서버 2</text>
+<text x="415" y="350" font-size="13" font-weight="600" fill="#b91c1c" text-anchor="middle">기억하는 것 없음</text>
+<text x="415" y="371" font-size="13" font-weight="600" fill="#b91c1c" text-anchor="middle">“무엇을 결제하나요?”</text>
+<line x1="222" y1="147" x2="324" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="222" y1="227" x2="324" y2="227" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="222" y1="347" x2="324" y2="347" stroke="#b91c1c" stroke-width="2" marker-end="url(#r)"/>
+<rect x="845" y="120" width="180" height="134" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="935" y="146" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">서버 1</text>
+<text x="935" y="170" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">기억하는 것 없음</text>
+<text x="935" y="191" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">요청만 보고 처리</text>
+<rect x="845" y="300" width="180" height="94" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="935" y="326" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">서버 2</text>
+<text x="935" y="350" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">기억하는 것 없음</text>
+<text x="935" y="371" font-size="13" font-weight="400" fill="#334155" text-anchor="middle">요청만 보고 결제</text>
+<line x1="742" y1="147" x2="844" y2="147" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="742" y1="227" x2="844" y2="227" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="742" y1="347" x2="844" y2="347" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+</svg>

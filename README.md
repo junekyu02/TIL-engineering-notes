@@ -91,6 +91,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - [혼잡 제어](Network/l4-transport/congestion-control.md)
 - [DNS와 작동 원리](Network/dns/dns.md)
 - [HTTP 알아보기](Network/http/http-overview.md)
+- [Stateful과 Stateless](Network/http/stateful-stateless.md)
 
 ---
 
