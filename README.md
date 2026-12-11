@@ -89,6 +89,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - [3-way, 4-way 핸드셰이크](Network/l4-transport/handshake.md)
 - [흐름 제어와 슬라이딩 윈도우](Network/l4-transport/flow-control.md)
 - [혼잡 제어](Network/l4-transport/congestion-control.md)
+- [DNS와 작동 원리](Network/dns/dns.md)
 
 ---
 
