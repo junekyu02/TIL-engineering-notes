@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" role="img" aria-label="ACK가 올 때마다 오른쪽으로 움직이는 슬라이딩 윈도우" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="960" height="500" fill="#ffffff"/>
+<rect x="40" y="20" width="20" height="20" fill="#e2e8f0" stroke="#64748b"/><text x="68" y="35" font-size="14" fill="#0f172a">확인받았다</text>
+<rect x="183" y="20" width="20" height="20" fill="#fde68a" stroke="#64748b"/><text x="211" y="35" font-size="14" fill="#0f172a">보냈고 확인을 기다린다</text>
+<rect x="417" y="20" width="20" height="20" fill="#bbf7d0" stroke="#64748b"/><text x="445" y="35" font-size="14" fill="#0f172a">지금 보내도 된다</text>
+<rect x="612" y="20" width="20" height="20" fill="#ffffff" stroke="#64748b"/><text x="640" y="35" font-size="14" fill="#0f172a">아직 보내면 안 된다</text>
+<text x="40" y="88" font-size="15" font-weight="700" fill="#0f172a">처음</text><text x="920" y="88" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">ack=2001, window=4000</text>
+<rect x="40" y="110" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="84.0" y="138" text-anchor="middle" font-size="13" fill="#475569">1~</text>
+<rect x="128" y="110" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="172.0" y="138" text-anchor="middle" font-size="13" fill="#475569">1001~</text>
+<rect x="216" y="110" width="88" height="46" fill="#fde68a" stroke="#94a3b8"/><text x="260.0" y="138" text-anchor="middle" font-size="13" fill="#713f12">2001~</text>
+<rect x="304" y="110" width="88" height="46" fill="#fde68a" stroke="#94a3b8"/><text x="348.0" y="138" text-anchor="middle" font-size="13" fill="#713f12">3001~</text>
+<rect x="392" y="110" width="88" height="46" fill="#bbf7d0" stroke="#94a3b8"/><text x="436.0" y="138" text-anchor="middle" font-size="13" fill="#14532d">4001~</text>
+<rect x="480" y="110" width="88" height="46" fill="#bbf7d0" stroke="#94a3b8"/><text x="524.0" y="138" text-anchor="middle" font-size="13" fill="#14532d">5001~</text>
+<rect x="568" y="110" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="612.0" y="138" text-anchor="middle" font-size="13" fill="#94a3b8">6001~</text>
+<rect x="656" y="110" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="700.0" y="138" text-anchor="middle" font-size="13" fill="#94a3b8">7001~</text>
+<rect x="744" y="110" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="788.0" y="138" text-anchor="middle" font-size="13" fill="#94a3b8">8001~</text>
+<rect x="832" y="110" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="876.0" y="138" text-anchor="middle" font-size="13" fill="#94a3b8">9001~</text>
+<rect x="216" y="105" width="352" height="56" fill="none" stroke="#1d4ed8" stroke-width="3" rx="4"/><text x="392.0" y="181" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4ed8">창 4,000바이트</text>
+<text x="40" y="223" font-size="15" font-weight="700" fill="#0f172a">ACK 도착 · 프로그램이 바로 읽었다</text><text x="920" y="223" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">ack=4001, window=4000</text>
+<rect x="40" y="245" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="84.0" y="273" text-anchor="middle" font-size="13" fill="#475569">1~</text>
+<rect x="128" y="245" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="172.0" y="273" text-anchor="middle" font-size="13" fill="#475569">1001~</text>
+<rect x="216" y="245" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="260.0" y="273" text-anchor="middle" font-size="13" fill="#475569">2001~</text>
+<rect x="304" y="245" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="348.0" y="273" text-anchor="middle" font-size="13" fill="#475569">3001~</text>
+<rect x="392" y="245" width="88" height="46" fill="#fde68a" stroke="#94a3b8"/><text x="436.0" y="273" text-anchor="middle" font-size="13" fill="#713f12">4001~</text>
+<rect x="480" y="245" width="88" height="46" fill="#fde68a" stroke="#94a3b8"/><text x="524.0" y="273" text-anchor="middle" font-size="13" fill="#713f12">5001~</text>
+<rect x="568" y="245" width="88" height="46" fill="#bbf7d0" stroke="#94a3b8"/><text x="612.0" y="273" text-anchor="middle" font-size="13" fill="#14532d">6001~</text>
+<rect x="656" y="245" width="88" height="46" fill="#bbf7d0" stroke="#94a3b8"/><text x="700.0" y="273" text-anchor="middle" font-size="13" fill="#14532d">7001~</text>
+<rect x="744" y="245" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="788.0" y="273" text-anchor="middle" font-size="13" fill="#94a3b8">8001~</text>
+<rect x="832" y="245" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="876.0" y="273" text-anchor="middle" font-size="13" fill="#94a3b8">9001~</text>
+<rect x="392" y="240" width="352" height="56" fill="none" stroke="#1d4ed8" stroke-width="3" rx="4"/><text x="568.0" y="316" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4ed8">창 4,000바이트</text>
+<text x="40" y="358" font-size="15" font-weight="700" fill="#0f172a">ACK 도착 · 프로그램이 2,000바이트를 아직 안 읽었다</text><text x="920" y="358" text-anchor="end" font-size="14" font-weight="600" fill="#1d4ed8">ack=6001, window=2000</text>
+<rect x="40" y="380" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="84.0" y="408" text-anchor="middle" font-size="13" fill="#475569">1~</text>
+<rect x="128" y="380" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="172.0" y="408" text-anchor="middle" font-size="13" fill="#475569">1001~</text>
+<rect x="216" y="380" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="260.0" y="408" text-anchor="middle" font-size="13" fill="#475569">2001~</text>
+<rect x="304" y="380" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="348.0" y="408" text-anchor="middle" font-size="13" fill="#475569">3001~</text>
+<rect x="392" y="380" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="436.0" y="408" text-anchor="middle" font-size="13" fill="#475569">4001~</text>
+<rect x="480" y="380" width="88" height="46" fill="#e2e8f0" stroke="#94a3b8"/><text x="524.0" y="408" text-anchor="middle" font-size="13" fill="#475569">5001~</text>
+<rect x="568" y="380" width="88" height="46" fill="#bbf7d0" stroke="#94a3b8"/><text x="612.0" y="408" text-anchor="middle" font-size="13" fill="#14532d">6001~</text>
+<rect x="656" y="380" width="88" height="46" fill="#bbf7d0" stroke="#94a3b8"/><text x="700.0" y="408" text-anchor="middle" font-size="13" fill="#14532d">7001~</text>
+<rect x="744" y="380" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="788.0" y="408" text-anchor="middle" font-size="13" fill="#94a3b8">8001~</text>
+<rect x="832" y="380" width="88" height="46" fill="#ffffff" stroke="#94a3b8"/><text x="876.0" y="408" text-anchor="middle" font-size="13" fill="#94a3b8">9001~</text>
+<rect x="568" y="375" width="176" height="56" fill="none" stroke="#1d4ed8" stroke-width="3" rx="4"/><text x="656.0" y="451" text-anchor="middle" font-size="13" font-weight="600" fill="#1d4ed8">창 2,000바이트</text>
+</svg>

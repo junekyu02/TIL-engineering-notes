@@ -87,6 +87,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - [NAT와 사설 IP](Network/l3-network/nat.md)
 - [TCP와 UDP](Network/l4-transport/tcp-vs-udp.md)
 - [3-way, 4-way 핸드셰이크](Network/l4-transport/handshake.md)
+- [흐름 제어와 슬라이딩 윈도우](Network/l4-transport/flow-control.md)
 
 ---
 
