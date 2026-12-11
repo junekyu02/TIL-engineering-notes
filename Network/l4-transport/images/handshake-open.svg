@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-label="3-way 핸드셰이크와 양쪽의 상태" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="960" height="370" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="250" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">클라이언트</text>
+<text x="710" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#0f172a">서버</text>
+<rect x="242.0" y="55" width="16" height="30" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+<text x="230" y="75.0" text-anchor="end" font-size="15" font-weight="600" fill="#0f172a">CLOSED</text>
+<rect x="242.0" y="85" width="16" height="120" fill="#fde68a" stroke="#64748b" stroke-width="1"/>
+<text x="230" y="141.0" text-anchor="end" font-size="15" font-weight="600" fill="#0f172a">SYN_SENT</text>
+<text x="230" y="160.0" text-anchor="end" font-size="13" fill="#475569">번호를 보내고 기다린다</text>
+<rect x="242.0" y="205" width="16" height="145" fill="#bbf7d0" stroke="#64748b" stroke-width="1"/>
+<text x="230" y="273.5" text-anchor="end" font-size="15" font-weight="600" fill="#0f172a">ESTABLISHED</text>
+<text x="230" y="292.5" text-anchor="end" font-size="13" fill="#475569">연결됨</text>
+<rect x="702.0" y="55" width="16" height="70" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+<text x="730" y="86.0" text-anchor="start" font-size="15" font-weight="600" fill="#0f172a">LISTEN</text>
+<text x="730" y="105.0" text-anchor="start" font-size="13" fill="#475569">연결을 기다린다</text>
+<rect x="702.0" y="125" width="16" height="160" fill="#fde68a" stroke="#64748b" stroke-width="1"/>
+<text x="730" y="201.0" text-anchor="start" font-size="15" font-weight="600" fill="#0f172a">SYN_RECEIVED</text>
+<text x="730" y="220.0" text-anchor="start" font-size="13" fill="#475569">확인을 기다린다</text>
+<rect x="702.0" y="285" width="16" height="65" fill="#bbf7d0" stroke="#64748b" stroke-width="1"/>
+<text x="730" y="313.5" text-anchor="start" font-size="15" font-weight="600" fill="#0f172a">ESTABLISHED</text>
+<text x="730" y="332.5" text-anchor="start" font-size="13" fill="#475569">연결됨</text>
+<line x1="260.0" y1="85" x2="699.0" y2="125" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="92.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4ed8">① SYN</text>
+<text x="480" y="135.0" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">seq=1000 · 내 번호는 1000부터</text>
+<line x1="700.0" y1="165" x2="261.0" y2="205" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="172.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4ed8">② SYN + ACK</text>
+<text x="480" y="215.0" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">seq=5000, ack=1001 · 네 번호 받았다, 내 번호는 5000부터</text>
+<line x1="260.0" y1="245" x2="699.0" y2="285" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="480" y="252.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1d4ed8">③ ACK</text>
+<text x="480" y="295.0" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">seq=1001, ack=5001 · 네 번호도 받았다</text>
+</svg>
