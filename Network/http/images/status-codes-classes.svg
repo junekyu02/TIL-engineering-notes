@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" role="img" aria-label="서버가 응답 상태 코드의 첫 자리를 고르는 흐름" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="820" height="420" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect x="20" y="40" width="150" height="50" rx="6" fill="#f1f5f9" stroke="#334155"/>
+<text x="95" y="62" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">요청 도착</text>
+<text x="95" y="80" font-size="12" fill="#475569" text-anchor="middle">POST /orders</text>
+<rect x="230" y="40" width="230" height="50" rx="25" fill="#ffffff" stroke="#334155"/>
+<text x="345" y="70" font-size="15" fill="#0f172a" text-anchor="middle">아직 처리 중인가?</text>
+<line x1="170" y1="65" x2="228" y2="65" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="460" y1="65" x2="530" y2="65" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="495" y="59" font-size="12" fill="#475569" text-anchor="middle">예</text>
+<rect x="532" y="43" width="70" height="44" rx="5" fill="#64748b"/>
+<text x="567" y="71" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">1xx</text>
+<text x="618" y="62" font-size="15" font-weight="700" fill="#0f172a">처리 중, 기다려 달라</text>
+<text x="618" y="81" font-size="13" font-family="Menlo, monospace" fill="#475569">100 Continue</text>
+<rect x="230" y="110" width="230" height="50" rx="25" fill="#ffffff" stroke="#334155"/>
+<text x="345" y="140" font-size="15" fill="#0f172a" text-anchor="middle">요청 자체가 잘못됐나?</text>
+<line x1="345" y1="90" x2="345" y2="108" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="355" y="104" font-size="12" fill="#475569">아니요</text>
+<line x1="460" y1="135" x2="530" y2="135" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="495" y="129" font-size="12" fill="#475569" text-anchor="middle">예</text>
+<rect x="532" y="113" width="70" height="44" rx="5" fill="#b45309"/>
+<text x="567" y="141" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">4xx</text>
+<text x="618" y="132" font-size="15" font-weight="700" fill="#0f172a">클라이언트가 고쳐서 다시</text>
+<text x="618" y="151" font-size="13" font-family="Menlo, monospace" fill="#475569">400, 401, 403, 404</text>
+<rect x="230" y="180" width="230" height="50" rx="25" fill="#ffffff" stroke="#334155"/>
+<text x="345" y="210" font-size="15" fill="#0f172a" text-anchor="middle">서버가 처리하다 실패했나?</text>
+<line x1="345" y1="160" x2="345" y2="178" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="355" y="174" font-size="12" fill="#475569">아니요</text>
+<line x1="460" y1="205" x2="530" y2="205" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="495" y="199" font-size="12" fill="#475569" text-anchor="middle">예</text>
+<rect x="532" y="183" width="70" height="44" rx="5" fill="#b91c1c"/>
+<text x="567" y="211" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">5xx</text>
+<text x="618" y="202" font-size="15" font-weight="700" fill="#0f172a">서버 쪽 문제, 나중에 다시</text>
+<text x="618" y="221" font-size="13" font-family="Menlo, monospace" fill="#475569">500, 502, 503, 504</text>
+<rect x="230" y="250" width="230" height="50" rx="25" fill="#ffffff" stroke="#334155"/>
+<text x="345" y="280" font-size="15" fill="#0f172a" text-anchor="middle">다른 곳으로 가야 하나?</text>
+<line x1="345" y1="230" x2="345" y2="248" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="355" y="244" font-size="12" fill="#475569">아니요</text>
+<line x1="460" y1="275" x2="530" y2="275" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="495" y="269" font-size="12" fill="#475569" text-anchor="middle">예</text>
+<rect x="532" y="253" width="70" height="44" rx="5" fill="#1d4ed8"/>
+<text x="567" y="281" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">3xx</text>
+<text x="618" y="272" font-size="15" font-weight="700" fill="#0f172a">추가 행동이 필요</text>
+<text x="618" y="291" font-size="13" font-family="Menlo, monospace" fill="#475569">301, 302, 304</text>
+<line x1="345" y1="300" x2="345" y2="328" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="355" y="318" font-size="12" fill="#475569">아니요</text>
+<rect x="230" y="330" width="230" height="50" rx="6" fill="#ffffff" stroke="#334155"/>
+<text x="345" y="360" font-size="15" fill="#0f172a" text-anchor="middle">요청대로 처리했다</text>
+<line x1="460" y1="355" x2="530" y2="355" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="532" y="333" width="70" height="44" rx="5" fill="#15803d"/>
+<text x="567" y="361" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">2xx</text>
+<text x="618" y="352" font-size="15" font-weight="700" fill="#0f172a">성공</text>
+<text x="618" y="371" font-size="13" font-family="Menlo, monospace" fill="#475569">200, 201, 204</text>
+<text x="20" y="408" font-size="13" fill="#64748b">실제 서버가 이 순서로 묻는 것은 아니다. 첫 자리가 무엇을 뜻하는지 한 줄로 이어 본 그림이다.</text>
+</svg>

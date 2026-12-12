@@ -101,6 +101,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [비연결성](Network/http/connectionless.md)
   - [HTTP 메서드](Network/http/http-methods.md)
   - [메서드의 속성: 안전, 멱등, 캐시 가능](Network/http/method-properties.md)
+  - [상태 코드 소개](Network/http/status-codes.md)
 
 ---
 
