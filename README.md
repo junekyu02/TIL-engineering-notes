@@ -77,22 +77,28 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 #### Network
 
-- [브라우저에 주소를 입력하면 일어나는 일](Network/http/browser-request-flow.md)
-- [네트워크의 기초](Network/basics/network-basics.md)
-- [OSI 7계층과 TCP/IP 4계층](Network/basics/osi-7-tcp-ip-4.md)
-- [MAC 주소와 IP 주소: 두 주소가 다 필요한 이유](Network/l2-datalink/mac-ip-address.md)
-- [ARP](Network/l2-datalink/arp.md)
-- [IP(인터넷 프로토콜)](Network/l3-network/ip.md)
-- [서브넷팅과 슈퍼넷팅, CIDR 표기](Network/l3-network/subnetting-supernetting.md)
-- [NAT와 사설 IP](Network/l3-network/nat.md)
-- [TCP와 UDP](Network/l4-transport/tcp-vs-udp.md)
-- [3-way, 4-way 핸드셰이크](Network/l4-transport/handshake.md)
-- [흐름 제어와 슬라이딩 윈도우](Network/l4-transport/flow-control.md)
-- [혼잡 제어](Network/l4-transport/congestion-control.md)
-- [DNS와 작동 원리](Network/dns/dns.md)
-- [HTTP 알아보기](Network/http/http-overview.md)
-- [Stateful과 Stateless](Network/http/stateful-stateless.md)
-- [비연결성](Network/http/connectionless.md)
+- 네트워크 기초
+  - [네트워크의 기초](Network/basics/network-basics.md)
+  - [OSI 7계층과 TCP/IP 4계층](Network/basics/osi-7-tcp-ip-4.md)
+- L2 데이터 링크 계층
+  - [MAC 주소와 IP 주소: 두 주소가 다 필요한 이유](Network/l2-datalink/mac-ip-address.md)
+  - [ARP](Network/l2-datalink/arp.md)
+- L3 네트워크 계층
+  - [IP(인터넷 프로토콜)](Network/l3-network/ip.md)
+  - [서브넷팅과 슈퍼넷팅, CIDR 표기](Network/l3-network/subnetting-supernetting.md)
+  - [NAT와 사설 IP](Network/l3-network/nat.md)
+- L4 전송 계층
+  - [TCP와 UDP](Network/l4-transport/tcp-vs-udp.md)
+  - [3-way, 4-way 핸드셰이크](Network/l4-transport/handshake.md)
+  - [흐름 제어와 슬라이딩 윈도우](Network/l4-transport/flow-control.md)
+  - [혼잡 제어](Network/l4-transport/congestion-control.md)
+- DNS
+  - [DNS와 작동 원리](Network/dns/dns.md)
+- HTTP
+  - [브라우저에 주소를 입력하면 일어나는 일](Network/http/browser-request-flow.md)
+  - [HTTP 알아보기](Network/http/http-overview.md)
+  - [Stateful과 Stateless](Network/http/stateful-stateless.md)
+  - [비연결성](Network/http/connectionless.md)
 
 ---
 
