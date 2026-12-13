@@ -109,7 +109,7 @@ DELETE는 다시 보내도 결과가 같지만, POST를 다시 보내면 주문�
 
 - Spring은 매핑에 없는 메서드가 오면 `HttpRequestMethodNotSupportedException`을 내고 405로 응답함
 - 서버가 받는 메서드 확인: `curl -i -X OPTIONS https://api.example.com/posts/7`
-- 서버 앞의 Nginx가 막는 경우도 있음. `limit_except`로 메서드를 제한해 둔 `location`이면 그 밖의 메서드는 앱까지 오지 못함
+- 서버 앞의 Nginx가 막는 경우도 있음. `limit_except`로 메서드를 제한해 둔 `location`이면 그 밖의 메서드는 앱까지 오지 못함. 이때는 `deny`로 막힌 것이라 405가 아니라 403이 돌아옴
 - `limit_except GET`은 HEAD도 함께 허용한다는 점도 알아 두기
 - HTML 폼은 GET과 POST만 보낼 수 있음. 폼에서 PATCH나 DELETE를 보내려면 Spring의 `HiddenHttpMethodFilter`처럼 `_method` 값을 읽어 바꿔 주는 장치가 필요
 
