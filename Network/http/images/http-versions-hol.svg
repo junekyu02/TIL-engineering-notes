@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 540" width="1060" height="540" role="img" aria-label="요청 A, B, C를 HTTP/1.1, HTTP/2, HTTP/3이 나르는 방식과 패킷 하나를 잃었을 때 기다리는 범위" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1060" height="540" fill="#ffffff"/>
+<rect x="16" y="16" width="1028" height="120" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="34" y="46" font-size="18" font-weight="700" fill="#0f172a">HTTP/1.1</text>
+<text x="34" y="68" font-size="13" fill="#475569">TCP 연결 하나</text>
+<line x1="250" y1="78" x2="1030" y2="78" stroke="#cbd5e1" stroke-width="22" stroke-linecap="round"/>
+<rect x="256" y="63" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="279.0" y="83" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="308" y="63" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="331.0" y="83" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="360" y="63" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="383.0" y="83" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="430" y="63" width="46" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="453.0" y="83" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B</text>
+<rect x="482" y="63" width="46" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="505.0" y="83" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B</text>
+<rect x="534" y="63" width="46" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="557.0" y="83" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B</text>
+<rect x="604" y="63" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="627.0" y="83" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="656" y="63" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="679.0" y="83" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="708" y="63" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="731.0" y="83" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<text x="250" y="122" font-size="13" fill="#334155">B는 A의 응답이 다 와야 시작한다. 동시에 보내려면 연결을 여러 개 연다</text>
+<rect x="16" y="150" width="1028" height="150" rx="6" fill="#fff7ed" stroke="#fdba74"/>
+<text x="34" y="180" font-size="18" font-weight="700" fill="#0f172a">HTTP/2</text>
+<text x="34" y="202" font-size="13" fill="#475569">TCP 연결 하나에 스트림 A, B, C</text>
+<line x1="250" y1="212" x2="1030" y2="212" stroke="#fed7aa" stroke-width="22" stroke-linecap="round"/>
+<rect x="256" y="197" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="279.0" y="217" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="308" y="197" width="46" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="331.0" y="217" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B</text>
+<rect x="360" y="197" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="383.0" y="217" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="412" y="197" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="435.0" y="217" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="464" y="197" width="46" height="30" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="487.0" y="218" font-size="16" font-weight="700" fill="#dc2626" text-anchor="middle">✕</text>
+<rect x="516" y="197" width="46" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="539.0" y="217" font-size="14" font-weight="700" fill="#94a3b8" text-anchor="middle">C</text>
+<rect x="568" y="197" width="46" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="591.0" y="217" font-size="14" font-weight="700" fill="#94a3b8" text-anchor="middle">A</text>
+<rect x="620" y="197" width="46" height="30" rx="4" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="643.0" y="217" font-size="14" font-weight="700" fill="#94a3b8" text-anchor="middle">C</text>
+<rect x="512" y="234" width="158" height="2" fill="#94a3b8"/>
+<text x="591.0" y="252" font-size="12" fill="#475569" text-anchor="middle">도착했지만 앞 패킷을 기다림</text>
+<rect x="682" y="197" width="70" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="717.0" y="217" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B 재전송</text>
+<rect x="758" y="197" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="781.0" y="217" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="810" y="197" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="833.0" y="217" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="862" y="197" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="885.0" y="217" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<text x="250" y="284" font-size="13" fill="#334155">TCP는 바이트를 순서대로만 넘겨준다. B의 패킷 하나를 잃으면 A와 C까지 멈춘다</text>
+<rect x="16" y="314" width="1028" height="210" rx="6" fill="#f0fdf4" stroke="#86efac"/>
+<text x="34" y="344" font-size="18" font-weight="700" fill="#0f172a">HTTP/3</text>
+<text x="34" y="366" font-size="13" fill="#475569">QUIC 연결 하나 (UDP 위)</text>
+<text x="238" y="396" font-size="13" fill="#334155" text-anchor="end">스트림 A</text>
+<line x1="250" y1="391" x2="1030" y2="391" stroke="#bbf7d0" stroke-width="20" stroke-linecap="round"/>
+<rect x="256" y="376" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="279.0" y="396" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="308" y="376" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="331.0" y="396" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="360" y="376" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="383.0" y="396" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<rect x="412" y="376" width="46" height="30" rx="4" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="435.0" y="396" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">A</text>
+<text x="238" y="438" font-size="13" fill="#334155" text-anchor="end">스트림 B</text>
+<line x1="250" y1="433" x2="1030" y2="433" stroke="#bbf7d0" stroke-width="20" stroke-linecap="round"/>
+<rect x="274" y="418" width="46" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="297.0" y="438" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B</text>
+<rect x="326" y="418" width="46" height="30" rx="4" fill="#ffffff" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="349.0" y="439" font-size="16" font-weight="700" fill="#dc2626" text-anchor="middle">✕</text>
+<text x="438" y="438" font-size="12" fill="#475569" text-anchor="middle">B만 기다림</text>
+<rect x="502" y="418" width="70" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="537.0" y="438" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B 재전송</text>
+<rect x="578" y="418" width="46" height="30" rx="4" fill="#fef3c7" stroke="#b45309"/>
+<text x="601.0" y="438" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">B</text>
+<text x="238" y="480" font-size="13" fill="#334155" text-anchor="end">스트림 C</text>
+<line x1="250" y1="475" x2="1030" y2="475" stroke="#bbf7d0" stroke-width="20" stroke-linecap="round"/>
+<rect x="292" y="460" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="315.0" y="480" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="344" y="460" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="367.0" y="480" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="396" y="460" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="419.0" y="480" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<rect x="448" y="460" width="46" height="30" rx="4" fill="#ede9fe" stroke="#6d28d9"/>
+<text x="471.0" y="480" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">C</text>
+<text x="250" y="512" font-size="13" fill="#334155">스트림마다 따로 순서를 맞춘다. B가 패킷을 잃어도 A와 C는 그대로 처리된다</text>
+</svg>

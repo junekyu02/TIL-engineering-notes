@@ -104,6 +104,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [상태 코드 소개](Network/http/status-codes.md)
   - [인증 헤더와 쿠키](Network/http/cookie-auth-headers.md)
   - [HTTP 캐시 기본 동작: 캐시가 없을 때와 있을 때](Network/http/http-cache.md)
+  - [HTTP/1.1, HTTP/2, HTTP/3](Network/http/http-versions.md)
 
 ---
 
