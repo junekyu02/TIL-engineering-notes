@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 500" width="1080" height="500" role="img" aria-label="Authorization 헤더는 클라이언트가 직접 싣고, 쿠키는 브라우저가 저장했다가 자동으로 싣는다" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1080" height="500" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect x="20" y="16" width="510" height="468" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="40" y="48" font-size="19" font-weight="700" fill="#0f172a">Authorization 헤더</text>
+<text x="40" y="72" font-size="14" fill="#475569">클라이언트 코드가 토큰을 들고 있다가 직접 싣는다</text>
+<rect x="38" y="88" width="124" height="34" rx="5" fill="#ffffff" stroke="#334155"/>
+<text x="100" y="111" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">앱</text>
+<line x1="100" y1="122" x2="100" y2="420" stroke="#94a3b8" stroke-dasharray="4 4"/>
+<rect x="378" y="88" width="124" height="34" rx="5" fill="#ffffff" stroke="#334155"/>
+<text x="440" y="111" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">API 서버</text>
+<line x1="440" y1="122" x2="440" y2="420" stroke="#94a3b8" stroke-dasharray="4 4"/>
+<line x1="100" y1="170" x2="440" y2="170" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="270" y="160" font-size="14" fill="#0f172a" text-anchor="middle">GET /orders</text>
+<line x1="440" y1="234" x2="100" y2="234" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="270" y="208" font-size="14" fill="#0f172a" text-anchor="middle">401 Unauthorized</text>
+<text x="270" y="226" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle" font-family="Menlo, Consolas, monospace">WWW-Authenticate: Bearer</text>
+<line x1="100" y1="298" x2="440" y2="298" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="270" y="272" font-size="14" fill="#0f172a" text-anchor="middle">GET /orders</text>
+<text x="270" y="290" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle" font-family="Menlo, Consolas, monospace">Authorization: Bearer &lt;토큰&gt;</text>
+<line x1="440" y1="362" x2="100" y2="362" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="270" y="352" font-size="14" fill="#0f172a" text-anchor="middle">200 OK</text>
+<rect x="40" y="432" width="470" height="38" rx="5" fill="#ffffff" stroke="#93c5fd"/>
+<text x="275" y="456" font-size="14" fill="#0f172a" text-anchor="middle">어떤 요청에 실을지는 코드가 정한다</text>
+<rect x="550" y="16" width="510" height="468" rx="6" fill="#fffbeb" stroke="#fcd34d"/>
+<text x="570" y="48" font-size="19" font-weight="700" fill="#0f172a">쿠키</text>
+<text x="570" y="72" font-size="14" fill="#475569">서버가 맡긴 값을 브라우저가 저장했다가 자동으로 싣는다</text>
+<rect x="568" y="88" width="124" height="34" rx="5" fill="#ffffff" stroke="#334155"/>
+<text x="630" y="111" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">브라우저</text>
+<line x1="630" y1="122" x2="630" y2="420" stroke="#94a3b8" stroke-dasharray="4 4"/>
+<rect x="908" y="88" width="124" height="34" rx="5" fill="#ffffff" stroke="#334155"/>
+<text x="970" y="111" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">웹 서버</text>
+<line x1="970" y1="122" x2="970" y2="420" stroke="#94a3b8" stroke-dasharray="4 4"/>
+<line x1="630" y1="170" x2="970" y2="170" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="800" y="160" font-size="14" fill="#0f172a" text-anchor="middle">POST /login</text>
+<line x1="970" y1="234" x2="630" y2="234" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="800" y="208" font-size="14" fill="#0f172a" text-anchor="middle">200 OK</text>
+<text x="800" y="226" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle" font-family="Menlo, Consolas, monospace">Set-Cookie: SID=a3f9; HttpOnly; Secure</text>
+<line x1="630" y1="298" x2="970" y2="298" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="800" y="272" font-size="14" fill="#0f172a" text-anchor="middle">GET /orders</text>
+<text x="800" y="290" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle" font-family="Menlo, Consolas, monospace">Cookie: SID=a3f9</text>
+<line x1="970" y1="362" x2="630" y2="362" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="800" y="352" font-size="14" fill="#0f172a" text-anchor="middle">200 OK</text>
+<rect x="570" y="432" width="470" height="38" rx="5" fill="#ffffff" stroke="#fcd34d"/>
+<text x="805" y="456" font-size="14" fill="#0f172a" text-anchor="middle">Domain, Path, SameSite가 맞으면 매 요청에 실린다</text>
+</svg>
