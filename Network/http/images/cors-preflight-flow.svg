@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" width="1060" height="560" role="img" aria-label="app.example.com의 스크립트가 api.example.com으로 PUT 요청을 보낼 때 브라우저가 OPTIONS 사전 요청으로 허락을 받고, 실제 요청의 응답 헤더를 확인한 뒤 스크립트에 넘기는 흐름" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d4ed8"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker>
+</defs>
+<rect width="1060" height="560" fill="#ffffff"/>
+<!-- lanes -->
+<rect x="30" y="20" width="230" height="58" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="145" y="44" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">페이지의 스크립트</text>
+<text x="145" y="65" font-size="13" fill="#475569" text-anchor="middle">출처 https://app.example.com</text>
+<rect x="400" y="20" width="230" height="58" rx="6" fill="#eff6ff" stroke="#1d4ed8"/>
+<text x="515" y="44" font-size="16" font-weight="700" fill="#1d4ed8" text-anchor="middle">브라우저</text>
+<text x="515" y="65" font-size="13" fill="#475569" text-anchor="middle">동일 출처 정책을 지키는 곳</text>
+<rect x="790" y="20" width="240" height="58" rx="6" fill="#f0fdf4" stroke="#15803d"/>
+<text x="910" y="44" font-size="16" font-weight="700" fill="#15803d" text-anchor="middle">API 서버</text>
+<text x="910" y="65" font-size="13" fill="#475569" text-anchor="middle">출처 https://api.example.com</text>
+<line x1="145" y1="78" x2="145" y2="540" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="515" y1="78" x2="515" y2="540" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="910" y1="78" x2="910" y2="540" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="5 4"/>
+<!-- 1 -->
+<line x1="150" y1="112" x2="508" y2="112" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="330" y="102" font-size="14" fill="#0f172a" text-anchor="middle">① fetch PUT /orders/7</text>
+<text x="330" y="132" font-size="12" fill="#475569" text-anchor="middle">Content-Type: application/json → 단순 요청이 아님</text>
+<!-- 2 preflight -->
+<rect x="530" y="148" width="370" height="132" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+<line x1="522" y1="178" x2="902" y2="178" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<text x="712" y="168" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">② 사전 요청 OPTIONS /orders/7 (쿠키 없음)</text>
+<text x="545" y="200" font-size="12" fill="#0f172a">Origin: https://app.example.com</text>
+<text x="545" y="217" font-size="12" fill="#0f172a">Access-Control-Request-Method: PUT</text>
+<text x="545" y="234" font-size="12" fill="#0f172a">Access-Control-Request-Headers: content-type</text>
+<line x1="903" y1="262" x2="522" y2="262" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<text x="712" y="254" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">③ 204 + 허락 헤더 (메서드, 헤더, Max-Age)</text>
+<!-- 3 actual -->
+<rect x="530" y="300" width="370" height="130" rx="6" fill="#f0fdf4" stroke="#bbf7d0"/>
+<line x1="522" y1="330" x2="902" y2="330" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<text x="712" y="320" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">④ 실제 요청 PUT /orders/7 (Origin 함께)</text>
+<text x="712" y="352" font-size="12" fill="#475569" text-anchor="middle">서버는 여기서 주문을 실제로 고친다</text>
+<line x1="903" y1="400" x2="522" y2="400" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<text x="712" y="380" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">⑤ 200 + Access-Control-Allow-Origin:</text>
+<text x="712" y="420" font-size="12" fill="#0f172a" text-anchor="middle">https://app.example.com</text>
+<!-- 4 check -->
+<rect x="410" y="448" width="210" height="44" rx="6" fill="#fff7ed" stroke="#c2410c"/>
+<text x="515" y="467" font-size="13" font-weight="700" fill="#c2410c" text-anchor="middle">⑥ 헤더의 출처가 맞는가?</text>
+<text x="515" y="484" font-size="12" fill="#475569" text-anchor="middle">맞으면 넘기고, 틀리면 CORS 오류</text>
+<line x1="408" y1="512" x2="152" y2="512" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="280" y="532" font-size="14" fill="#0f172a" text-anchor="middle">⑦ 응답 본문을 스크립트에 넘김</text>
+<text x="1030" y="548" font-size="12" fill="#64748b" text-anchor="end">③에서 거절되면 ④는 아예 보내지 않는다</text>
+</svg>
