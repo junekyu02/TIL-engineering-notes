@@ -108,6 +108,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [CORS와 동일 출처 정책](Network/http/cors.md)
 - TLS
   - [SSL과 TLS](Network/tls/ssl-tls.md)
+  - [SSL 핸드셰이크](Network/tls/ssl-handshake.md)
 
 ---
 
