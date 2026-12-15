@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 600" width="1060" height="600" role="img" aria-label="프록시는 나가는 요청을, 리버스 프록시는 들어오는 요청을 대신 전달한다" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<rect width="1060" height="600" fill="#ffffff"/>
+<text x="30" y="34" font-size="17" font-weight="700" fill="#1e3a8a">프록시: 안에서 밖으로 나가는 요청을 대신 보낸다</text>
+<rect x="30" y="50" width="560" height="215" rx="10" fill="#eff6ff" stroke="#1d4ed8" stroke-dasharray="6 4"/>
+<text x="46" y="72" font-size="12.5" fill="#1e3a8a">회사 네트워크 (클라이언트 쪽이 관리)</text>
+<text x="30" y="324" font-size="17" font-weight="700" fill="#14532d">리버스 프록시: 밖에서 들어오는 요청을 대신 받는다</text>
+<rect x="470" y="340" width="560" height="215" rx="10" fill="#f0fdf4" stroke="#15803d" stroke-dasharray="6 4"/>
+<text x="1014" y="362" font-size="12.5" fill="#14532d" text-anchor="end">서비스 네트워크 (서버 쪽이 관리)</text>
+<g font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">
+<g fill="#ffffff" stroke="#94a3b8"><rect x="60" y="92" width="150" height="44" rx="6"/><rect x="60" y="186" width="150" height="44" rx="6"/><rect x="840" y="92" width="180" height="44" rx="6"/><rect x="840" y="186" width="180" height="44" rx="6"/>
+<rect x="60" y="382" width="150" height="44" rx="6"/><rect x="60" y="476" width="150" height="44" rx="6"/><rect x="840" y="376" width="170" height="40" rx="6"/><rect x="840" y="430" width="170" height="40" rx="6"/><rect x="840" y="484" width="170" height="40" rx="6"/></g>
+<rect x="410" y="128" width="150" height="66" rx="6" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/><rect x="500" y="417" width="150" height="66" rx="6" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+<text x="135" y="119">직원 PC</text><text x="135" y="213">배치 서버</text><text x="485" y="158">프록시</text><text x="485" y="179" font-size="12" font-weight="400">203.0.113.7</text>
+<text x="930" y="119">api.pay.example</text><text x="930" y="213">news.example</text>
+<text x="135" y="409">사용자 A</text><text x="135" y="503">사용자 B</text><text x="575" y="447">리버스 프록시</text><text x="575" y="468" font-size="12" font-weight="400">shop.example.com</text>
+<text x="925" y="401">주문 서버</text><text x="925" y="455">회원 서버</text><text x="925" y="509">정적 파일</text></g>
+<g stroke="#334155" stroke-width="1.8" marker-end="url(#m)"><line x1="212" y1="114" x2="406" y2="150"/><line x1="212" y1="208" x2="406" y2="172"/><line x1="562" y1="150" x2="836" y2="114"/><line x1="562" y1="172" x2="836" y2="208"/>
+<line x1="212" y1="404" x2="496" y2="440"/><line x1="212" y1="498" x2="496" y2="460"/><line x1="652" y1="438" x2="836" y2="398"/><line x1="652" y1="450" x2="836" y2="450"/><line x1="652" y1="462" x2="836" y2="502"/></g>
+<g font-size="12" fill="#475569" text-anchor="middle"><text x="700" y="166">인터넷</text><text x="340" y="454">인터넷</text><text x="738" y="400">/orders</text><text x="762" y="444">/members</text><text x="738" y="502">/static</text></g>
+<text x="46" y="254" font-size="12.5" fill="#1e3a8a">밖의 서버가 보는 상대는 프록시 하나뿐이다. 누가 보냈는지는 모른다.</text>
+<text x="1014" y="544" font-size="12.5" fill="#14532d" text-anchor="end">사용자가 보는 상대는 리버스 프록시 하나뿐이다. 뒤에 무엇이 있는지는 모른다.</text>
+<text x="30" y="586" font-size="12" fill="#64748b">점선은 프록시를 두고 관리하는 쪽의 네트워크</text>
+</svg>
