@@ -99,9 +99,9 @@ TLS 1.2까지는 고를 수 있는 암호 조합이 많았고, 그중 약한 것
 - 그래서 코드로 인프라를 만들 때는 `ELBSecurityPolicy-TLS13-1-2-2021-06`처럼 정책을 직접 적어 둠
 - ALB에서 TLS가 끝나면 뒤의 서버는 평문 HTTP를 받는다. 이때 원래 요청이 HTTPS였는지는 `X-Forwarded-Proto`로 알아야 하고, [쿠키의 `Secure`](../http/cookie-auth-headers.md)나 리다이렉트 주소가 여기에 달림
 
-### 웹 서버: Nginx는 기본이 이미 1.2와 1.3이다
+### 웹 서버: Nginx는 1.27.3부터 기본이 1.2와 1.3이다
 
-- Nginx의 `ssl_protocols` 기본값은 `TLSv1.2 TLSv1.3`
+- Nginx의 `ssl_protocols` 기본값은 1.27.3부터 `TLSv1.2 TLSv1.3`. 그 전 버전은 기본으로 1.0과 1.1까지 열리니 직접 적어 둠
 - 옛 설정 파일을 복사해 쓰다 보면 `TLSv1 TLSv1.1`이 그대로 남아 있는 경우가 있으니, 지울 것은 이 줄
 - 서버가 어떤 버전을 받아 주는지는 버전을 정해 붙여 보면 됨: `openssl s_client -connect example.com:443 -tls1_2`
 - OpenSSL 3은 클라이언트 쪽에서도 1.0과 1.1을 막아 두어서, 옛 버전이 열렸는지 볼 때는 `-tls1_1 -cipher 'DEFAULT:@SECLEVEL=0'`처럼 함께 줘야 함. 그래도 실패하면 서버가 막은 것
