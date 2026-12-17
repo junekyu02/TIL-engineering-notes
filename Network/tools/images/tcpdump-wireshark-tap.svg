@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-label="tcpdump가 패킷의 복사본을 받는 자리" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="960" height="300" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker></defs>
+<rect x="30" y="90" width="150" height="110" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="105.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">네트워크</text>
+<text x="105.0" y="165" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">보안 그룹은 여기서 거름</text>
+<rect x="250" y="90" width="120" height="110" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="310.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">랜카드</text>
+<text x="310.0" y="165" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">eth0</text>
+<rect x="430" y="90" width="120" height="110" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="490.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">tcpdump</text>
+<text x="490.0" y="165" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">복사본을 받음</text>
+<rect x="610" y="90" width="130" height="110" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<text x="675.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">방화벽 규칙</text>
+<text x="675.0" y="165" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">iptables</text>
+<rect x="800" y="90" width="130" height="110" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+<text x="865.0" y="140" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">소켓</text>
+<text x="865.0" y="165" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">내 프로그램</text>
+<line x1="184" y1="118" x2="246" y2="118" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="246" y1="176" x2="184" y2="176" stroke="#c2410c" stroke-width="2" marker-end="url(#r)"/>
+<line x1="374" y1="118" x2="426" y2="118" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="426" y1="176" x2="374" y2="176" stroke="#c2410c" stroke-width="2" marker-end="url(#r)"/>
+<line x1="554" y1="118" x2="606" y2="118" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="606" y1="176" x2="554" y2="176" stroke="#c2410c" stroke-width="2" marker-end="url(#r)"/>
+<line x1="744" y1="118" x2="796" y2="118" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="796" y1="176" x2="744" y2="176" stroke="#c2410c" stroke-width="2" marker-end="url(#r)"/>
+<text x="480" y="40" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">들어오는 패킷: 방화벽에서 버려져도 캡처에는 찍힌다</text>
+<text x="480" y="255" text-anchor="middle" font-size="16" font-weight="700" fill="#b91c1c">나가는 패킷: 방화벽이 버리면 캡처에 찍히지 않는다</text>
+</svg>

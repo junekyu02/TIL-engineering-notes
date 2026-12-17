@@ -118,6 +118,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [웹소켓과 HTTP의 차이](Network/realtime/websocket.md)
 - 네트워크 도구
   - [curl로 요청과 응답 뜯어 보기](Network/tools/curl.md)
+  - [패킷 캡처로 핸드셰이크 관찰하기](Network/tools/tcpdump-wireshark.md)
 
 ---
 

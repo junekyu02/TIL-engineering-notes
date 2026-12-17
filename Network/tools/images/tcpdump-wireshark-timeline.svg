@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-label="캡처에 찍힌 패킷 열 개와 그 사이의 시간" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="960" height="640" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker></defs>
+<text x="420" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">앱 서버 (여기서 캡처)</text>
+<text x="700" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">결제 서버</text>
+<line x1="420" y1="48" x2="420" y2="615" stroke="#94a3b8" stroke-width="3"/>
+<line x1="700" y1="48" x2="700" y2="615" stroke="#94a3b8" stroke-width="3"/>
+<rect x="40" y="62" width="150" height="96" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+<text x="115" y="104" text-anchor="middle" font-size="16" font-weight="700" fill="#1d4ed8">연결</text>
+<text x="115" y="126" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">왕복 한 번</text>
+<rect x="40" y="176" width="150" height="264" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.5"/>
+<text x="115" y="302" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">요청과 응답</text>
+<rect x="40" y="458" width="150" height="150" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5"/>
+<text x="115" y="526" text-anchor="middle" font-size="16" font-weight="700" fill="#c2410c">종료</text>
+<text x="115" y="548" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">앱 서버가 먼저</text>
+<line x1="423" y1="74" x2="697" y2="94" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="79" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.000000</text>
+<text x="560.0" y="75.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[S]  SYN</text>
+<line x1="697" y1="106" x2="423" y2="126" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="131" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.020112</text>
+<text x="560.0" y="107.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[S.]  SYN + ACK</text>
+<line x1="423" y1="140" x2="697" y2="160" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="145" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.020160</text>
+<text x="560.0" y="141.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[.]  ACK</text>
+<line x1="423" y1="192" x2="697" y2="212" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="197" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.020395</text>
+<text x="560.0" y="193.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[P.]  POST /payments</text>
+<line x1="697" y1="226" x2="423" y2="246" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="251" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.040531</text>
+<text x="560.0" y="227.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[.]  받았다</text>
+<line x1="697" y1="378" x2="423" y2="398" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="403" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.220874</text>
+<text x="560.0" y="379.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[P.]  200 OK</text>
+<line x1="423" y1="412" x2="697" y2="432" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="417" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.220921</text>
+<text x="560.0" y="413.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[.]  받았다</text>
+<line x1="423" y1="474" x2="697" y2="494" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="479" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.221340</text>
+<text x="560.0" y="475.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[F.]  FIN</text>
+<line x1="697" y1="526" x2="423" y2="546" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="551" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.241502</text>
+<text x="560.0" y="527.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[F.]  FIN</text>
+<line x1="423" y1="566" x2="697" y2="586" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="406" y="571" text-anchor="end" font-size="13" font-weight="400" fill="#475569" font-family="Menlo, Consolas, monospace">0.241549</text>
+<text x="560.0" y="567.0" text-anchor="middle" font-size="14" font-weight="600" fill="#0f172a">[.]  ACK</text>
+<rect x="693" y="214" width="14" height="162" rx="3" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5"/>
+<text x="722" y="290" text-anchor="start" font-size="15" font-weight="700" fill="#15803d">서버가 일한 시간</text>
+<text x="722" y="312" text-anchor="start" font-size="14" font-weight="400" fill="#15803d">약 180ms</text>
+<text x="722" y="100" text-anchor="start" font-size="14" font-weight="700" fill="#1d4ed8">SYN에서 SYN+ACK까지</text>
+<text x="722" y="121" text-anchor="start" font-size="14" font-weight="400" fill="#1d4ed8">20ms = 왕복 시간</text>
+</svg>
