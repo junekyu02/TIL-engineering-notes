@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 590" width="1060" height="590" role="img" aria-label="3초마다 묻는 HTTP와 연결을 유지하는 웹소켓에서 같은 메시지가 도착하는 시각" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs>
+<rect width="1060" height="590" fill="#ffffff"/>
+<line x1="530" y1="20" x2="530" y2="545" stroke="#e2e8f0"/>
+<g font-size="17" font-weight="700"><text x="30" y="34" fill="#92400e">HTTP로 3초마다 묻기</text><text x="560" y="34" fill="#14532d">웹소켓</text></g>
+<g fill="#f1f5f9" stroke="#475569"><rect x="60" y="54" width="110" height="36" rx="6"/><rect x="380" y="54" width="110" height="36" rx="6"/><rect x="590" y="54" width="110" height="36" rx="6"/><rect x="910" y="54" width="110" height="36" rx="6"/></g>
+<g font-size="14" font-weight="700" text-anchor="middle" fill="#0f172a"><text x="115" y="77">브라우저</text><text x="435" y="77">서버</text><text x="645" y="77">브라우저</text><text x="965" y="77">서버</text></g>
+<g stroke="#94a3b8" stroke-dasharray="4 4"><line x1="115" y1="90" x2="115" y2="540"/><line x1="435" y1="90" x2="435" y2="540"/></g>
+<g stroke="#15803d" stroke-width="5" opacity="0.35"><line x1="645" y1="165" x2="645" y2="540"/><line x1="965" y1="165" x2="965" y2="540"/></g>
+<g stroke="#94a3b8" stroke-dasharray="4 4"><line x1="645" y1="90" x2="645" y2="165"/><line x1="965" y1="90" x2="965" y2="165"/></g>
+<g stroke="#334155" stroke-width="1.8" marker-end="url(#b)"><line x1="119" y1="118" x2="431" y2="124"/><line x1="431" y1="144" x2="119" y2="150"/><line x1="119" y1="378" x2="431" y2="384"/><line x1="431" y1="404" x2="119" y2="410"/><line x1="649" y1="118" x2="961" y2="124"/><line x1="961" y1="154" x2="649" y2="160"/></g>
+<g stroke="#15803d" stroke-width="2.2" marker-end="url(#g)"><line x1="961" y1="234" x2="649" y2="240"/><line x1="649" y1="304" x2="961" y2="310"/><line x1="961" y1="350" x2="649" y2="356"/></g>
+<g font-size="13" fill="#334155" text-anchor="middle"><text x="275" y="112">새 메시지 있어?</text><text x="275" y="140">없음</text><text x="275" y="372">새 메시지 있어?</text><text x="275" y="400">"저녁 먹자"</text><text x="805" y="112">웹소켓으로 바꾸자 (HTTP 요청)</text><text x="805" y="146">101, 바꿈</text></g>
+<g font-size="13" fill="#14532d" text-anchor="middle"><text x="805" y="228">"저녁 먹자"</text><text x="805" y="298">"좋아"</text><text x="805" y="344">"7시에 보자"</text></g>
+<g fill="#f59e0b"><circle cx="435" cy="230" r="7"/><circle cx="965" cy="230" r="7"/></g>
+<text x="422" y="235" font-size="13" font-weight="700" fill="#92400e" text-anchor="end">1초: 새 메시지가 생김</text>
+<rect x="452" y="230" width="12" height="154" fill="#fcd34d"/><text x="474" y="302" font-size="12.5" fill="#92400e">2초</text><text x="474" y="318" font-size="12.5" fill="#92400e">대기</text>
+<g font-size="12.5" fill="#64748b" text-anchor="end"><text x="104" y="122">0초</text><text x="104" y="382">3초</text><text x="634" y="122">0초</text><text x="634" y="238">1초</text></g>
+<g font-size="13" fill="#475569"><text x="275" y="470" text-anchor="middle">물어본 순간에만 답을 받는다</text><text x="805" y="440" text-anchor="middle">연결을 유지하고,</text><text x="805" y="460" text-anchor="middle">어느 쪽이든 아무 때나 보낸다</text></g>
+<text x="30" y="574" font-size="12.5" fill="#64748b">같은 메시지가 1초에 생겼을 때. 왼쪽은 3초에, 오른쪽은 생기자마자 받는다. 초록색 선은 유지되는 웹소켓 연결이다.</text>
+</svg>
