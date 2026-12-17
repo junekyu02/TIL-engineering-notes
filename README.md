@@ -113,6 +113,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [HTTPS가 동작하는 방식](Network/tls/https.md)
 - 웹 인프라
   - [프록시와 리버스 프록시](Network/web-infra/proxy-reverse-proxy.md)
+  - [CDN](Network/web-infra/cdn.md)
 
 ---
 
