@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="파일 요청은 웹 서버에서 끝나고, 주문 조회는 WAS까지 간다" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="960" height="430" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1d4ed8"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker></defs>
+<rect x="30" y="90" width="120" height="270" rx="8" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="90" y="220" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">브라우저</text>
+<rect x="290" y="60" width="220" height="330" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="400" y="88" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">웹 서버</text>
+<text x="400" y="110" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">Nginx</text>
+<rect x="310" y="140" width="180" height="84" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="400" y="176" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">디스크의 파일</text>
+<text x="400" y="200" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155" font-family="Menlo, Consolas, monospace">/var/www/logo.png</text>
+<rect x="310" y="290" width="180" height="74" rx="8" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="400" y="322" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">뒤로 전달</text>
+<text x="400" y="345" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">/api 로 시작하면</text>
+<rect x="590" y="230" width="220" height="160" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="700" y="258" text-anchor="middle" font-size="18" font-weight="700" fill="#15803d">WAS</text>
+<text x="700" y="279" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">톰캣 + 내 코드</text>
+<rect x="610" y="296" width="180" height="74" rx="8" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+<text x="700" y="328" text-anchor="middle" font-size="15" font-weight="600" fill="#0f172a">스레드 하나가 실행</text>
+<text x="700" y="351" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155">조회하고 JSON을 만듦</text>
+<rect x="860" y="290" width="80" height="80" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="900" y="335" text-anchor="middle" font-size="17" font-weight="700" fill="#c2410c">DB</text>
+<line x1="154" y1="165" x2="306" y2="165" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="306" y1="200" x2="154" y2="200" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<text x="220" y="154" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0f172a" font-family="Menlo, Consolas, monospace">GET /logo.png</text>
+<text x="220" y="220" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">파일 그대로</text>
+<line x1="154" y1="312" x2="306" y2="312" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<line x1="306" y1="346" x2="154" y2="346" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<text x="220" y="301" text-anchor="middle" font-size="11.5" font-weight="400" fill="#0f172a" font-family="Menlo, Consolas, monospace">GET /api/orders/42</text>
+<text x="220" y="366" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">방금 만든 JSON</text>
+<line x1="494" y1="312" x2="606" y2="312" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<line x1="606" y1="346" x2="494" y2="346" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<line x1="794" y1="320" x2="856" y2="320" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<line x1="856" y1="344" x2="794" y2="344" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<text x="590" y="150" text-anchor="start" font-size="15" font-weight="700" fill="#1d4ed8">파일 요청은 여기서 끝난다</text>
+<text x="590" y="174" text-anchor="start" font-size="13.5" font-weight="400" fill="#334155">WAS의 스레드를 쓰지 않는다</text>
+</svg>
