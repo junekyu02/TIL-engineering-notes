@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" width="1120" height="440" role="img" aria-label="POST /api/orders 요청이 커널, 톰캣, 필터, DispatcherServlet, 컨트롤러와 서비스, 커넥션 풀을 지나 DB까지 갔다가 돌아오는 흐름" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1120" height="440" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker></defs>
+<text x="20" y="40" text-anchor="start" font-size="14" font-weight="600" fill="#0f172a" font-family="Menlo, Consolas, monospace">POST /api/orders</text>
+<text x="20" y="62" text-anchor="start" font-size="12.5" font-weight="400" fill="#334155">요청이 들어와서</text>
+<rect x="20" y="110" width="130" height="130" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="85.0" y="140" text-anchor="middle" font-size="14.5" font-weight="700" fill="#475569">1. 커널</text>
+<text x="85.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">핸드셰이크</text>
+<text x="85.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">accept 큐</text>
+<rect x="28" y="250" width="114" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="85.0" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#b91c1c">줄 100</text>
+<rect x="165" y="110" width="150" height="130" rx="8" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
+<text x="240.0" y="140" text-anchor="middle" font-size="14.5" font-weight="700" fill="#15803d">2. 톰캣</text>
+<text x="240.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">Acceptor · Poller</text>
+<text x="240.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">HTTP 읽기</text>
+<rect x="173" y="250" width="134" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="240.0" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#b91c1c">연결 8192 · 스레드 200</text>
+<rect x="330" y="110" width="120" height="130" rx="8" fill="#fefce8" stroke="#a16207" stroke-width="1.5"/>
+<text x="390.0" y="140" text-anchor="middle" font-size="14.5" font-weight="700" fill="#a16207">3. 필터</text>
+<text x="390.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">인증</text>
+<text x="390.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">로깅</text>
+<rect x="465" y="110" width="170" height="130" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="550.0" y="140" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">4. DispatcherServlet</text>
+<text x="550.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">컨트롤러 찾기</text>
+<text x="550.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">JSON ↔ 객체</text>
+<rect x="650" y="110" width="150" height="130" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="725.0" y="140" text-anchor="middle" font-size="14.5" font-weight="700" fill="#c2410c">5. 컨트롤러 · 서비스</text>
+<text x="725.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">내 코드</text>
+<text x="725.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">트랜잭션</text>
+<rect x="815" y="110" width="120" height="130" rx="8" fill="#fdf2f8" stroke="#be185d" stroke-width="1.5"/>
+<text x="875.0" y="140" text-anchor="middle" font-size="14.5" font-weight="700" fill="#be185d">커넥션 풀</text>
+<text x="875.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">HikariCP</text>
+<text x="875.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">빌리고 반납</text>
+<rect x="823" y="250" width="104" height="26" rx="13" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+<text x="875.0" y="268" text-anchor="middle" font-size="12" font-weight="600" fill="#b91c1c">커넥션 10</text>
+<rect x="950" y="110" width="150" height="130" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="1.5"/>
+<text x="1025.0" y="140" text-anchor="middle" font-size="14.5" font-weight="700" fill="#475569">DB</text>
+<text x="1025.0" y="176" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">MySQL</text>
+<text x="1025.0" y="200" text-anchor="middle" font-size="13" font-weight="500" fill="#0f172a">쿼리 실행</text>
+<line x1="151" y1="155" x2="162" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="164" y1="218" x2="153" y2="218" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="316" y1="155" x2="327" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="329" y1="218" x2="318" y2="218" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="451" y1="155" x2="462" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="464" y1="218" x2="453" y2="218" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="636" y1="155" x2="647" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="649" y1="218" x2="638" y2="218" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="801" y1="155" x2="812" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="814" y1="218" x2="803" y2="218" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<line x1="936" y1="155" x2="947" y2="155" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="949" y1="218" x2="938" y2="218" stroke="#15803d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<text x="1100" y="40" text-anchor="end" font-size="14" font-weight="600" fill="#15803d" font-family="Menlo, Consolas, monospace">201 Created</text>
+<text x="1100" y="62" text-anchor="end" font-size="12.5" font-weight="400" fill="#334155">같은 길을 거꾸로 지나 나간다 (점선)</text>
+<line x1="165" y1="305" x2="1100" y2="305" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="165" y1="297" x2="165" y2="313" stroke="#1d4ed8" stroke-width="3"/>
+<line x1="1100" y1="297" x2="1100" y2="313" stroke="#1d4ed8" stroke-width="3"/>
+<text x="632" y="333" text-anchor="middle" font-size="14" font-weight="700" fill="#1d4ed8">작업 스레드 하나가 요청을 읽을 때부터 응답을 다 쓸 때까지 이 구간을 맡는다</text>
+<text x="632" y="355" text-anchor="middle" font-size="12.5" font-weight="400" fill="#334155" font-family="Menlo, Consolas, monospace">http-nio-8080-exec-1</text>
+<text x="632" y="389" text-anchor="middle" font-size="13" font-weight="400" fill="#334155">DB가 답할 때까지 스레드는 멈춰서 기다리고, 그동안 커넥션 하나도 함께 묶여 있다</text>
+<rect x="20" y="405" width="14" height="14" rx="7" fill="#fef2f2" stroke="#dc2626"/>
+<text x="42" y="417" text-anchor="start" font-size="12.5" font-weight="400" fill="#334155">붉은 칸은 그 구간의 기본 한도 (Spring Boot, HikariCP 기본값)</text>
+</svg>

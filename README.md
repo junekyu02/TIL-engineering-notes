@@ -44,6 +44,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - 웹 서버
   - [웹 서버와 WAS의 차이](Server/web-server/web-server-vs-was.md)
   - [서블릿과 서블릿 컨테이너](Server/web-server/servlet.md)
+  - [요청 하나가 서버 안에서 처리되는 전체 흐름](Server/web-server/request-lifecycle.md)
 
 ---
 
