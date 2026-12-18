@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-label="같은 요청 세 개를 요청당 스레드 모델은 스레드 세 개로, 이벤트 루프 모델은 스레드 한 개로 처리하는 시간선" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1000" height="520" fill="#ffffff"/>
+<defs><pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#f1f5f9"/><line x1="0" y1="0" x2="0" y2="8" stroke="#cbd5e1" stroke-width="3"/></pattern></defs>
+<text x="20" y="34" text-anchor="start" font-size="16" font-weight="700" fill="#0f172a">요청당 스레드: 스레드 3개가 요청 3개를 하나씩 맡는다</text>
+<text x="20" y="80" text-anchor="start" font-size="13.5" font-weight="600" fill="#0f172a">스레드 1</text>
+<rect x="150" y="58" width="44" height="32" rx="4" fill="#1d4ed8"/>
+<text x="172.0" y="79" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">A</text>
+<rect x="194" y="58" width="560" height="32" fill="url(#h)" stroke="#cbd5e1"/>
+<text x="474.0" y="79" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">요청 A의 응답을 기다리며 멈춰 있음</text>
+<rect x="754" y="58" width="44" height="32" rx="4" fill="#1d4ed8"/>
+<text x="776.0" y="79" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">A</text>
+<text x="20" y="126" text-anchor="start" font-size="13.5" font-weight="600" fill="#0f172a">스레드 2</text>
+<rect x="180" y="104" width="44" height="32" rx="4" fill="#c2410c"/>
+<text x="202.0" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">B</text>
+<rect x="224" y="104" width="560" height="32" fill="url(#h)" stroke="#cbd5e1"/>
+<text x="504.0" y="125" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">요청 B의 응답을 기다리며 멈춰 있음</text>
+<rect x="784" y="104" width="44" height="32" rx="4" fill="#c2410c"/>
+<text x="806.0" y="125" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">B</text>
+<text x="20" y="172" text-anchor="start" font-size="13.5" font-weight="600" fill="#0f172a">스레드 3</text>
+<rect x="210" y="150" width="44" height="32" rx="4" fill="#15803d"/>
+<text x="232.0" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">C</text>
+<rect x="254" y="150" width="560" height="32" fill="url(#h)" stroke="#cbd5e1"/>
+<text x="534.0" y="171" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">요청 C의 응답을 기다리며 멈춰 있음</text>
+<rect x="814" y="150" width="44" height="32" rx="4" fill="#15803d"/>
+<text x="836.0" y="171" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">C</text>
+<text x="150" y="214" text-anchor="start" font-size="13" font-weight="400" fill="#334155">기다리는 동안에도 스레드는 그 요청의 것이다. 네 번째 요청이 오면 스레드가 하나 더 있어야 한다</text>
+<line x1="20" y1="240" x2="980" y2="240" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="20" y="280" text-anchor="start" font-size="16" font-weight="700" fill="#0f172a">이벤트 루프: 스레드 1개가 준비된 요청만 골라 처리한다</text>
+<text x="20" y="326" text-anchor="start" font-size="13.5" font-weight="600" fill="#0f172a">루프 스레드</text>
+<rect x="150" y="304" width="752" height="32" fill="#f8fafc" stroke="#cbd5e1"/>
+<rect x="150" y="304" width="44" height="32" rx="4" fill="#1d4ed8"/>
+<text x="172.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">A</text>
+<rect x="754" y="304" width="30" height="32" rx="4" fill="#1d4ed8"/>
+<text x="769" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">A</text>
+<rect x="194" y="304" width="44" height="32" rx="4" fill="#c2410c"/>
+<text x="216.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">B</text>
+<rect x="784" y="304" width="30" height="32" rx="4" fill="#c2410c"/>
+<text x="799" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">B</text>
+<rect x="238" y="304" width="44" height="32" rx="4" fill="#15803d"/>
+<text x="260.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">C</text>
+<rect x="814" y="304" width="44" height="32" rx="4" fill="#15803d"/>
+<text x="836.0" y="325" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">C</text>
+<text x="518.0" y="325" text-anchor="middle" font-size="12.5" font-weight="500" fill="#475569">비어 있음: 그사이에 온 다른 요청을 처리할 수 있다</text>
+<text x="20" y="367" text-anchor="start" font-size="12.5" font-weight="400" fill="#334155">요청 A의 연결</text>
+<line x1="194" y1="362" x2="754" y2="362" stroke="#1d4ed8" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="194" cy="362" r="4" fill="#1d4ed8"/><circle cx="754" cy="362" r="4" fill="#1d4ed8"/>
+<text x="20" y="393" text-anchor="start" font-size="12.5" font-weight="400" fill="#334155">요청 B의 연결</text>
+<line x1="238" y1="388" x2="784" y2="388" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="238" cy="388" r="4" fill="#c2410c"/><circle cx="784" cy="388" r="4" fill="#c2410c"/>
+<text x="20" y="419" text-anchor="start" font-size="12.5" font-weight="400" fill="#334155">요청 C의 연결</text>
+<line x1="282" y1="414" x2="814" y2="414" stroke="#15803d" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="282" cy="414" r="4" fill="#15803d"/><circle cx="814" cy="414" r="4" fill="#15803d"/>
+<text x="302" y="450" text-anchor="start" font-size="13" font-weight="400" fill="#334155">응답을 기다리는 일은 커널이 맡는다. 응답이 도착하면 루프에 알려 준다</text>
+<text x="150" y="486" text-anchor="start" font-size="13" font-weight="400" fill="#334155">스레드는 한 번도 멈추지 않는다. 그 대신 처리 하나가 오래 걸리면 뒤의 요청이 모두 밀린다</text>
+</svg>
