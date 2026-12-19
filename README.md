@@ -68,6 +68,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [Spring MVC 구조](Frameworks/spring/mvc/spring-mvc.md)
   - [DispatcherServlet의 개념과 동작 과정](Frameworks/spring/mvc/dispatcher-servlet.md)
   - [서블릿 필터와 인터셉터](Frameworks/spring/mvc/filter-vs-interceptor.md)
+  - [@ExceptionHandler로 예외 처리하기](Frameworks/spring/mvc/exception-handler.md)
 
 ---
 

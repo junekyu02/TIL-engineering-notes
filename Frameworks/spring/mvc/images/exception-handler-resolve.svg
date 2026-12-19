@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 450" width="1000" height="450" role="img" aria-label="서비스에서 던진 OrderNotFoundException이 컨트롤러를 지나 DispatcherServlet에 잡히고, 리졸버가 컨트롤러와 ControllerAdvice에서 가장 가까운 타입의 ExceptionHandler 메서드를 골라 404 응답을 만드는 과정" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1000" height="450" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#15803d"/></marker></defs>
+<rect x="760" y="30" width="220" height="64" rx="8" fill="#faf5ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text x="870.0" y="59.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7e22ce">OrderService</text>
+<text x="870.0" y="78.0" text-anchor="middle" font-size="12" fill="#334155">예외를 던진다</text>
+<rect x="470" y="30" width="220" height="64" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="580.0" y="59.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#c2410c">OrderController</text>
+<text x="580.0" y="78.0" text-anchor="middle" font-size="12" fill="#334155">잡지 않으면 그대로 올라간다</text>
+<rect x="150" y="30" width="250" height="64" rx="8" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
+<text x="275.0" y="59.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">DispatcherServlet</text>
+<text x="275.0" y="78.0" text-anchor="middle" font-size="12" fill="#334155">예외를 잡아 리졸버에 넘긴다</text>
+<line x1="760" y1="62" x2="696" y2="62" stroke="#b91c1c" stroke-width="2" marker-end="url(#r)"/>
+<line x1="470" y1="62" x2="406" y2="62" stroke="#b91c1c" stroke-width="2" marker-end="url(#r)"/>
+<text x="725" y="22" text-anchor="middle" font-size="11.5" font-weight="600" fill="#b91c1c" font-family="Menlo, Consolas, monospace">OrderNotFoundException</text>
+<line x1="275" y1="94" x2="275" y2="136" stroke="#b91c1c" stroke-width="2" marker-end="url(#r)"/>
+<rect x="150" y="140" width="830" height="230" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<text x="166" y="164" font-size="13.5" font-weight="700" fill="#475569">ExceptionHandlerExceptionResolver</text>
+<text x="420" y="164" font-size="12" fill="#334155">이 예외를 받을 @ExceptionHandler 메서드를 찾는다</text>
+<rect x="170" y="182" width="280" height="170" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+<text x="186" y="206" font-size="13" font-weight="700" fill="#c2410c">① 예외가 난 컨트롤러 안</text>
+<text x="186" y="236" font-size="12.5" fill="#334155">OrderController에는</text>
+<text x="186" y="255" font-size="12.5" fill="#334155">@ExceptionHandler가 없다</text>
+<text x="186" y="290" font-size="12.5" fill="#334155">있었다면 여기서 끝난다</text>
+<line x1="450" y1="267" x2="476" y2="267" stroke="#334155" stroke-width="2"/>
+<path d="M472 262L482 267L472 272z" fill="#334155"/>
+<rect x="484" y="182" width="476" height="170" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5"/>
+<text x="500" y="206" font-size="13" font-weight="700" fill="#0f766e">② @RestControllerAdvice</text>
+<rect x="500" y="218" width="444" height="32" rx="6" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+<text x="512" y="239" font-size="12" fill="#0f172a" font-family="Menlo, Consolas, monospace">handle(OrderNotFoundException)</text>
+<text x="860" y="239" text-anchor="end" font-size="12" fill="#334155">같은 타입</text>
+<text x="930" y="239" text-anchor="end" font-size="12.5" font-weight="700" fill="#15803d">← 선택</text>
+<rect x="500" y="258" width="444" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="512" y="279" font-size="12" fill="#0f172a" font-family="Menlo, Consolas, monospace">handle(BusinessException)</text>
+<text x="930" y="279" text-anchor="end" font-size="12" fill="#334155">부모 타입</text>
+<rect x="500" y="298" width="444" height="32" rx="6" fill="#f8fafc" stroke="#94a3b8" stroke-width="1"/>
+<text x="512" y="319" font-size="12" fill="#0f172a" font-family="Menlo, Consolas, monospace">handle(Exception)</text>
+<text x="930" y="319" text-anchor="end" font-size="12" fill="#334155">3단계 위</text>
+<path d="M720 352 L720 394 L24 394" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#g)"/>
+<text x="14" y="384" font-size="12.5" font-weight="600" fill="#15803d">404 + 오류 JSON</text>
+<text x="150" y="428" font-size="12.5" fill="#334155">맞는 메서드가 하나도 없으면 다음 리졸버로 넘어가고, 끝까지 없으면 /error가 만드는 기본 500 응답이 나간다.</text>
+</svg>
