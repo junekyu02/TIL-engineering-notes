@@ -80,6 +80,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 - DB 기초
   - [데이터베이스와 DBMS](DataBase/basics/database-dbms.md)
+  - [키의 개념과 종류](DataBase/basics/key.md)
 
 ---
 
