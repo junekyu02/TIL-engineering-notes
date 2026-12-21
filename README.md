@@ -78,6 +78,9 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 
 #### DataBase
 
+- DB 기초
+  - [데이터베이스와 DBMS](DataBase/basics/database-dbms.md)
+
 ---
 
 #### Design Pattern
