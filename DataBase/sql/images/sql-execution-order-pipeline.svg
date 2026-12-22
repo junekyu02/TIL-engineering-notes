@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 300" width="1040" height="300" role="img" aria-label="SELECT 문의 절 일곱 개를 실행 순서대로 늘어놓고 단계마다 남는 행 수를 적은 그림" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1040" height="300" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="20" y="34" font-size="16" font-weight="700" fill="#0f172a">실행 순서 (왼쪽에서 오른쪽으로)</text>
+<text x="20" y="56" font-size="13" fill="#475569">상자 위의 숫자는 그 절을 쿼리에 적는 순서</text>
+<text x="80.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 2</text>
+<rect x="20" y="100" width="120" height="64" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="80.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">FROM</text>
+<text x="80.0" y="148" font-size="12" fill="#475569" text-anchor="middle">테이블에서 읽음</text>
+<text x="80.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">7행</text>
+<line x1="142" y1="132" x2="161" y2="132" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="224.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 3</text>
+<rect x="164" y="100" width="120" height="64" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="224.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">WHERE</text>
+<text x="224.0" y="148" font-size="12" fill="#475569" text-anchor="middle">행을 거름</text>
+<text x="224.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">6행</text>
+<line x1="286" y1="132" x2="305" y2="132" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="368.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 4</text>
+<rect x="308" y="100" width="120" height="64" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="368.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">GROUP BY</text>
+<text x="368.0" y="148" font-size="12" fill="#475569" text-anchor="middle">행을 묶음</text>
+<text x="368.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">3그룹</text>
+<line x1="430" y1="132" x2="449" y2="132" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="512.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 5</text>
+<rect x="452" y="100" width="120" height="64" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="512.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">HAVING</text>
+<text x="512.0" y="148" font-size="12" fill="#475569" text-anchor="middle">그룹을 거름</text>
+<text x="512.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">2그룹</text>
+<line x1="574" y1="132" x2="593" y2="132" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="656.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 1</text>
+<rect x="596" y="100" width="120" height="64" rx="6" fill="#fef9c3" stroke="#94a3b8"/>
+<text x="656.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">SELECT</text>
+<text x="656.0" y="148" font-size="12" fill="#475569" text-anchor="middle">컬럼과 계산식</text>
+<text x="656.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">2행</text>
+<line x1="718" y1="132" x2="737" y2="132" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="800.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 6</text>
+<rect x="740" y="100" width="120" height="64" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="800.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">ORDER BY</text>
+<text x="800.0" y="148" font-size="12" fill="#475569" text-anchor="middle">정렬</text>
+<text x="800.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">2행</text>
+<line x1="862" y1="132" x2="881" y2="132" stroke="#334155" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="944.0" y="90" font-size="12" fill="#b45309" text-anchor="middle">적는 순서 7</text>
+<rect x="884" y="100" width="120" height="64" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="944.0" y="127" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">LIMIT</text>
+<text x="944.0" y="148" font-size="12" fill="#475569" text-anchor="middle">개수 제한</text>
+<text x="944.0" y="196" font-size="15" font-weight="700" fill="#0f172a" text-anchor="middle">1행</text>
+<text x="20" y="230" font-size="13" fill="#0f172a">· 굵은 숫자는 예시 쿼리에서 그 단계를 지난 뒤 남는 행(그룹)의 수</text>
+<text x="20" y="254" font-size="13" fill="#0f172a">· SELECT는 가장 먼저 적지만 다섯째로 실행됨. 그래서 SELECT에서 붙인 별칭은 그 앞 단계인 WHERE에서 쓸 수 없음</text>
+</svg>
