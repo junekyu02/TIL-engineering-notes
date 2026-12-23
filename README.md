@@ -86,6 +86,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - SQL
   - [MySQL 쿼리문 정리](DataBase/sql/mysql-query-summary.md)
   - [SELECT 문의 실행 순서](DataBase/sql/sql-execution-order.md)
+  - [조인 연산: INNER JOIN, OUTER JOIN](DataBase/sql/join.md)
 
 ---
 
