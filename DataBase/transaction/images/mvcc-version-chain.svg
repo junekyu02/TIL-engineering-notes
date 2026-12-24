@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img" aria-label="상품 한 행의 버전 세 개를 Read View로 차례로 판정하는 과정" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker></defs>
+<rect width="960" height="430" fill="#ffffff"/>
+<text x="20" y="32" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">상품 2번 행의 가격: Read View가 볼 수 있는 버전이 나올 때까지 거슬러 올라간다</text>
+<rect x="20" y="54" width="920" height="62" rx="6" fill="#eff6ff" stroke="#93c5fd"/>
+<text x="36" y="80" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">A의 Read View</text>
+<text x="170" y="80" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">진행 중이던 트랜잭션: 101, 103</text>
+<text x="430" y="80" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">그중 가장 작은 번호: 101</text>
+<text x="670" y="80" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">다음에 발급될 번호: 104</text>
+<text x="170" y="102" font-size="12" font-weight="400" fill="#475569" text-anchor="start">A가 처음 SELECT한 순간에 만들어진 목록</text>
+<text x="20" y="150" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">테이블의 행 (최신 버전)</text>
+<text x="340" y="150" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">undo log에 남은 이전 버전</text>
+<rect x="20" y="164" width="280" height="84" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="36" y="196" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">가격 17000</text>
+<text x="36" y="226" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">바꾼 트랜잭션: 105</text>
+<rect x="340" y="164" width="280" height="84" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="356" y="196" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">가격 18000</text>
+<text x="356" y="226" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">바꾼 트랜잭션: 101</text>
+<rect x="660" y="164" width="280" height="84" rx="6" fill="#dcfce7" stroke="#16a34a"/>
+<text x="676" y="196" font-size="17" font-weight="700" fill="#0f172a" text-anchor="start">가격 20000</text>
+<text x="676" y="226" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">바꾼 트랜잭션: 90</text>
+<line x1="300" y1="206" x2="338" y2="206" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="620" y1="206" x2="658" y2="206" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="160" y1="250" x2="160" y2="284" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="480" y1="250" x2="480" y2="284" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="800" y1="250" x2="800" y2="284" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="20" y="286" width="280" height="96" rx="6" fill="#fef2f2" stroke="#94a3b8"/>
+<text x="36" y="312" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">105는 104 이상</text>
+<text x="36" y="336" font-size="13" font-weight="400" fill="#475569" text-anchor="start">스냅샷 뒤에 시작한 트랜잭션</text>
+<text x="36" y="364" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="start">보이지 않음</text>
+<rect x="340" y="286" width="280" height="96" rx="6" fill="#fef2f2" stroke="#94a3b8"/>
+<text x="356" y="312" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">101은 진행 중 목록에 있음</text>
+<text x="356" y="336" font-size="13" font-weight="400" fill="#475569" text-anchor="start">그때 커밋되지 않았던 트랜잭션</text>
+<text x="356" y="364" font-size="14" font-weight="700" fill="#b91c1c" text-anchor="start">보이지 않음</text>
+<rect x="660" y="286" width="280" height="96" rx="6" fill="#f0fdf4" stroke="#94a3b8"/>
+<text x="676" y="312" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start">90은 101보다 작음</text>
+<text x="676" y="336" font-size="13" font-weight="400" fill="#475569" text-anchor="start">스냅샷 전에 이미 커밋됨</text>
+<text x="676" y="364" font-size="14" font-weight="700" fill="#15803d" text-anchor="start">보임: A는 20000을 읽는다</text>
+<text x="20" y="412" font-size="13" font-weight="400" fill="#475569" text-anchor="start">101과 105가 지금은 커밋을 마쳤더라도, A의 Read View가 그대로인 한 결과는 같다.</text>
+</svg>

@@ -90,6 +90,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - 트랜잭션
   - [트랜잭션과 ACID](DataBase/transaction/transaction-acid.md)
   - [격리 수준과 이상 현상 재현](DataBase/transaction/isolation-level.md)
+  - [MVCC](DataBase/transaction/mvcc.md)
 
 ---
 
