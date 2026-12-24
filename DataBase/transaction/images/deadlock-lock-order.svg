@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" width="980" height="430" role="img" aria-label="잠그는 순서가 반대일 때 생기는 고리와, 순서를 맞췄을 때의 한 줄 대기" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#dc2626"/></marker></defs>
+<rect width="980" height="430" fill="#ffffff"/>
+<text x="20" y="32" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">상품 2번과 5번을 함께 사는 주문 두 건</text>
+<rect x="20" y="48" width="460" height="364" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="36" y="74" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">순서가 제각각: 고리가 생긴다</text>
+<text x="36" y="94" font-size="12" font-weight="400" fill="#475569" text-anchor="start">장바구니에 담은 순서대로 재고를 줄인다</text>
+<rect x="40" y="126" width="130" height="58" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="105" y="151" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">주문 A</text>
+<text x="105" y="170" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">2번 다음 5번</text>
+<rect x="330" y="126" width="130" height="58" rx="6" fill="#fef9c3" stroke="#94a3b8"/>
+<text x="395" y="160" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">상품 2번 행</text>
+<rect x="40" y="286" width="130" height="58" rx="6" fill="#fef9c3" stroke="#94a3b8"/>
+<text x="105" y="320" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">상품 5번 행</text>
+<rect x="330" y="286" width="130" height="58" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="395" y="311" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">주문 B</text>
+<text x="395" y="330" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">5번 다음 2번</text>
+<line x1="328" y1="155" x2="172" y2="155" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="250" y="146" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">A가 잠금</text>
+<line x1="395" y1="284" x2="395" y2="188" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="387" y="240" font-size="12" font-weight="700" fill="#b91c1c" text-anchor="end">2번을 기다림</text>
+<line x1="172" y1="315" x2="328" y2="315" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="250" y="306" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">B가 잠금</text>
+<line x1="105" y1="186" x2="105" y2="282" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="113" y="240" font-size="12" font-weight="700" fill="#b91c1c" text-anchor="start">5번을 기다림</text>
+<text x="36" y="386" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">화살표를 따라가면 제자리로 돌아온다. 둘 다 끝낼 수 없다.</text>
+<rect x="500" y="48" width="460" height="364" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+<text x="516" y="74" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">번호 순서로 통일: 한 줄로 기다린다</text>
+<text x="516" y="94" font-size="12" font-weight="400" fill="#475569" text-anchor="start">두 주문 모두 2번을 먼저, 5번을 나중에 줄인다</text>
+<rect x="520" y="126" width="130" height="58" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="585" y="151" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">주문 A</text>
+<text x="585" y="170" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">2번 다음 5번</text>
+<rect x="810" y="126" width="130" height="58" rx="6" fill="#fef9c3" stroke="#94a3b8"/>
+<text x="875" y="160" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">상품 2번 행</text>
+<rect x="520" y="286" width="130" height="58" rx="6" fill="#fef9c3" stroke="#94a3b8"/>
+<text x="585" y="320" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">상품 5번 행</text>
+<rect x="810" y="286" width="130" height="58" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="875" y="311" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">주문 B</text>
+<text x="875" y="330" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">2번 다음 5번</text>
+<line x1="808" y1="155" x2="652" y2="155" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="730" y="146" font-size="12" font-weight="700" fill="#475569" text-anchor="middle">A가 잠금</text>
+<line x1="875" y1="284" x2="875" y2="188" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+<text x="867" y="240" font-size="12" font-weight="700" fill="#b91c1c" text-anchor="end">2번을 기다림</text>
+<line x1="585" y1="284" x2="585" y2="188" stroke="#475569" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="593" y="240" font-size="12" font-weight="700" fill="#475569" text-anchor="start">A가 잠금</text>
+<text x="516" y="386" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">B는 아직 아무것도 쥐지 않았다. A가 끝나면 B가 이어서 한다.</text>
+</svg>
