@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 440" width="940" height="440" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="940" height="440" fill="#fbfbf9"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c2410c"/></marker></defs>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#222">WHERE email = 'kim@example.com' 한 건을 찾을 때 거치는 두 트리</text>
+<text x="220" y="68" font-size="14" font-weight="700" fill="#222" text-anchor="middle">세컨더리 인덱스 idx_email</text>
+<text x="220" y="88" font-size="12" fill="#555" text-anchor="middle">email 순서로 정렬</text>
+<rect x="180" y="104" width="80" height="28" fill="#fff" stroke="#888"/><text x="220" y="123" font-size="12" text-anchor="middle" fill="#444">루트</text>
+<rect x="70" y="170" width="80" height="28" fill="#fff" stroke="#888"/><text x="110" y="189" font-size="12" text-anchor="middle" fill="#444">브랜치</text>
+<line x1="220" y1="132" x2="110" y2="170" stroke="#aaa"/>
+<rect x="180" y="170" width="80" height="28" fill="#fff" stroke="#888"/><text x="220" y="189" font-size="12" text-anchor="middle" fill="#444">브랜치</text>
+<line x1="220" y1="132" x2="220" y2="170" stroke="#aaa"/>
+<rect x="290" y="170" width="80" height="28" fill="#fff" stroke="#888"/><text x="330" y="189" font-size="12" text-anchor="middle" fill="#444">브랜치</text>
+<line x1="220" y1="132" x2="330" y2="170" stroke="#aaa"/>
+<text x="700" y="68" font-size="14" font-weight="700" fill="#222" text-anchor="middle">클러스터드 인덱스 (PRIMARY)</text>
+<text x="700" y="88" font-size="12" fill="#555" text-anchor="middle">id 순서로 정렬</text>
+<rect x="660" y="104" width="80" height="28" fill="#fff" stroke="#888"/><text x="700" y="123" font-size="12" text-anchor="middle" fill="#444">루트</text>
+<rect x="550" y="170" width="80" height="28" fill="#fff" stroke="#888"/><text x="590" y="189" font-size="12" text-anchor="middle" fill="#444">브랜치</text>
+<line x1="700" y1="132" x2="590" y2="170" stroke="#aaa"/>
+<rect x="660" y="170" width="80" height="28" fill="#fff" stroke="#888"/><text x="700" y="189" font-size="12" text-anchor="middle" fill="#444">브랜치</text>
+<line x1="700" y1="132" x2="700" y2="170" stroke="#aaa"/>
+<rect x="770" y="170" width="80" height="28" fill="#fff" stroke="#888"/><text x="810" y="189" font-size="12" text-anchor="middle" fill="#444">브랜치</text>
+<line x1="700" y1="132" x2="810" y2="170" stroke="#aaa"/>
+<text x="380" y="246" font-size="12" fill="#444" text-anchor="end">리프: 인덱스 컬럼 + 기본 키</text>
+<rect x="60" y="256" width="320" height="28" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="170.0" y="275" font-size="12" text-anchor="middle" fill="#222">han@example.com</text>
+<line x1="280" y1="256" x2="280" y2="284" stroke="#bbb"/>
+<text x="330.0" y="275" font-size="12" text-anchor="middle" fill="#222">id = 12</text>
+<rect x="60" y="284" width="320" height="28" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="170.0" y="303" font-size="12" text-anchor="middle" fill="#222">kim@example.com</text>
+<line x1="280" y1="284" x2="280" y2="312" stroke="#bbb"/>
+<text x="330.0" y="303" font-size="12" text-anchor="middle" fill="#222">id = 7</text>
+<rect x="60" y="312" width="320" height="28" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="170.0" y="331" font-size="12" text-anchor="middle" fill="#222">lee@example.com</text>
+<line x1="280" y1="312" x2="280" y2="340" stroke="#bbb"/>
+<text x="330.0" y="331" font-size="12" text-anchor="middle" fill="#222">id = 3</text>
+<text x="500" y="246" font-size="12" fill="#444">리프: 행 전체</text>
+<rect x="500" y="256" width="400" height="28" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="535.0" y="275" font-size="12" text-anchor="middle" fill="#222">id = 3</text>
+<line x1="570" y1="256" x2="570" y2="284" stroke="#bbb"/>
+<text x="660.0" y="275" font-size="12" text-anchor="middle" fill="#222">lee@example.com</text>
+<line x1="750" y1="256" x2="750" y2="284" stroke="#bbb"/>
+<text x="800.0" y="275" font-size="12" text-anchor="middle" fill="#222">이서준</text>
+<line x1="850" y1="256" x2="850" y2="284" stroke="#bbb"/>
+<text x="875.0" y="275" font-size="12" text-anchor="middle" fill="#222">…</text>
+<rect x="500" y="284" width="400" height="28" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="535.0" y="303" font-size="12" text-anchor="middle" fill="#222">id = 7</text>
+<line x1="570" y1="284" x2="570" y2="312" stroke="#bbb"/>
+<text x="660.0" y="303" font-size="12" text-anchor="middle" fill="#222">kim@example.com</text>
+<line x1="750" y1="284" x2="750" y2="312" stroke="#bbb"/>
+<text x="800.0" y="303" font-size="12" text-anchor="middle" fill="#222">김하늘</text>
+<line x1="850" y1="284" x2="850" y2="312" stroke="#bbb"/>
+<text x="875.0" y="303" font-size="12" text-anchor="middle" fill="#222">…</text>
+<rect x="500" y="312" width="400" height="28" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="535.0" y="331" font-size="12" text-anchor="middle" fill="#222">id = 12</text>
+<line x1="570" y1="312" x2="570" y2="340" stroke="#bbb"/>
+<text x="660.0" y="331" font-size="12" text-anchor="middle" fill="#222">han@example.com</text>
+<line x1="750" y1="312" x2="750" y2="340" stroke="#bbb"/>
+<text x="800.0" y="331" font-size="12" text-anchor="middle" fill="#222">한지우</text>
+<line x1="850" y1="312" x2="850" y2="340" stroke="#bbb"/>
+<text x="875.0" y="331" font-size="12" text-anchor="middle" fill="#222">…</text>
+<line x1="220" y1="198" x2="220" y2="254" stroke="#aaa"/>
+<line x1="700" y1="198" x2="700" y2="254" stroke="#aaa"/>
+<path d="M150,118 C110,150 100,210 100,250" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#a)"/>
+<text x="30" y="150" font-size="12" fill="#c2410c">① email로</text><text x="30" y="166" font-size="12" fill="#c2410c">리프까지 탐색</text>
+<path d="M380,298 C450,298 470,118 656,118" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<text x="430" y="150" font-size="12" fill="#c2410c" text-anchor="middle">② 얻은 기본 키 7로</text><text x="430" y="166" font-size="12" fill="#c2410c" text-anchor="middle">루트부터 다시 탐색</text>
+<path d="M770,118 C790,160 800,210 800,250" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#a)"/>
+<text x="820" y="150" font-size="12" fill="#c2410c">③ 리프에서</text><text x="820" y="166" font-size="12" fill="#c2410c">행 전체를 읽음</text>
+<text x="24" y="380" font-size="13" fill="#222">세컨더리 인덱스의 리프에는 행이 없고 기본 키만 있다. 그래서 다른 컬럼이 필요하면 클러스터드 인덱스를 한 번 더 탐색한다.</text>
+<text x="24" y="404" font-size="13" fill="#222">기본 키로 바로 조회하면(WHERE id = 7) 오른쪽 트리만 한 번 타면 끝난다.</text>
+</svg>
