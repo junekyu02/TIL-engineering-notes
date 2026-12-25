@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="940" height="420" fill="#fbfbf9"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c2410c"/></marker><marker id="g" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#888"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1d4ed8"/></marker></defs>
+<text x="24" y="82" font-size="13" fill="#444">루트 노드</text>
+<text x="24" y="182" font-size="13" fill="#444">브랜치 노드</text>
+<text x="24" y="292" font-size="13" fill="#444">리프 노드</text>
+<text x="24" y="30" font-size="16" font-weight="700" fill="#222">B+Tree: 키 71을 찾는 경로와 리프 노드의 연결</text>
+<rect x="469.0" y="60" width="62" height="34" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="500.0" y="82" font-size="14" text-anchor="middle" fill="#222">40</text>
+<rect x="299.0" y="160" width="62" height="34" fill="#fff" stroke="#888" stroke-width="1"/>
+<text x="330.0" y="182" font-size="14" text-anchor="middle" fill="#222">20</text>
+<rect x="608.0" y="160" width="62" height="34" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="639.0" y="182" font-size="14" text-anchor="middle" fill="#222">60</text>
+<rect x="670.0" y="160" width="62" height="34" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="701.0" y="182" font-size="14" text-anchor="middle" fill="#222">80</text>
+<rect x="108.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="139.0" y="292" font-size="14" text-anchor="middle" fill="#222">5</text>
+<rect x="170.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="201.0" y="292" font-size="14" text-anchor="middle" fill="#222">12</text>
+<rect x="268.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="299.0" y="292" font-size="14" text-anchor="middle" fill="#222">20</text>
+<rect x="330.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="361.0" y="292" font-size="14" text-anchor="middle" fill="#222">31</text>
+<rect x="438.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="469.0" y="292" font-size="14" text-anchor="middle" fill="#222">40</text>
+<rect x="500.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="531.0" y="292" font-size="14" text-anchor="middle" fill="#222">52</text>
+<rect x="608.0" y="270" width="62" height="34" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="639.0" y="292" font-size="14" text-anchor="middle" fill="#222">60</text>
+<rect x="670.0" y="270" width="62" height="34" fill="#fde9d9" stroke="#c2410c" stroke-width="2"/>
+<text x="701.0" y="292" font-size="14" text-anchor="middle" fill="#222">71</text>
+<rect x="778.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="809.0" y="292" font-size="14" text-anchor="middle" fill="#222">80</text>
+<rect x="840.0" y="270" width="62" height="34" fill="#eef3fb" stroke="#888" stroke-width="1"/>
+<text x="871.0" y="292" font-size="14" text-anchor="middle" fill="#222">93</text>
+<line x1="480" y1="94" x2="340" y2="158" stroke="#888" stroke-width="1" marker-end="url(#g)"/>
+<line x1="520" y1="94" x2="660" y2="158" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<line x1="310" y1="194" x2="180" y2="268" stroke="#888" stroke-width="1" marker-end="url(#g)"/>
+<line x1="350" y1="194" x2="335" y2="268" stroke="#888" stroke-width="1" marker-end="url(#g)"/>
+<line x1="620" y1="194" x2="510" y2="268" stroke="#888" stroke-width="1" marker-end="url(#g)"/>
+<line x1="670" y1="194" x2="670" y2="268" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<line x1="720" y1="194" x2="830" y2="268" stroke="#888" stroke-width="1" marker-end="url(#g)"/>
+<line x1="232" y1="287" x2="265" y2="287" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="392" y1="287" x2="435" y2="287" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="562" y1="287" x2="605" y2="287" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<line x1="732" y1="287" x2="775" y2="287" stroke="#1d4ed8" stroke-width="2" marker-end="url(#b)"/>
+<text x="555" y="118" font-size="12" fill="#c2410c">① 71 ≥ 40 → 오른쪽</text>
+<text x="540" y="232" font-size="12" fill="#c2410c">② 60 ≤ 71 &lt; 80 → 가운데</text>
+<text x="670" y="325" font-size="12" fill="#c2410c" text-anchor="middle">③ 리프에서 71 발견</text>
+<text x="24" y="368" font-size="13" fill="#222">루트와 브랜치에는 길을 가르는 키와 자식 페이지의 위치만 있고, 실제 레코드는 모두 리프에 있다.</text>
+<text x="24" y="392" font-size="13" fill="#1d4ed8">리프끼리는 키 순서대로 연결되어 있어, 범위 검색은 시작 리프를 찾은 뒤 옆으로 따라가며 읽는다.</text>
+</svg>
