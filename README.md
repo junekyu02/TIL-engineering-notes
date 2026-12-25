@@ -93,6 +93,8 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [MVCC](DataBase/transaction/mvcc.md)
   - [비관적 락과 낙관적 락: 원리와 선택 기준](DataBase/transaction/optimistic-pessimistic-lock.md)
   - [데이터베이스 데드락: 발생 조건과 대응](DataBase/transaction/deadlock.md)
+- 인덱스
+  - [인덱스와 동작 원리](DataBase/index/index.md)
 
 ---
 
