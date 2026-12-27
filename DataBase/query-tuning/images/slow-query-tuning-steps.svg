@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="1000" height="300" fill="#fbfbf9"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c2410c"/></marker></defs>
+<text x="24" y="34" font-size="16" font-weight="700" fill="#222" text-anchor="start">슬로우 쿼리를 고치는 다섯 단계</text>
+<rect x="24" y="64" width="168" height="130" rx="8" fill="#dbe7f7" stroke="#888"/>
+<text x="108" y="92" font-size="15" font-weight="700" fill="#222" text-anchor="middle">1 찾기</text>
+<text x="108" y="116" font-size="12" font-weight="400" fill="#555" text-anchor="middle">어떤 쿼리가 느린가</text>
+<text x="108" y="148" font-size="13" font-weight="400" fill="#222" text-anchor="middle">슬로우 쿼리 로그</text>
+<text x="108" y="170" font-size="13" font-weight="400" fill="#222" text-anchor="middle">APM</text>
+<line x1="193" y1="129" x2="215" y2="129" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="218" y="64" width="168" height="130" rx="8" fill="#fbf0c9" stroke="#888"/>
+<text x="302" y="92" font-size="15" font-weight="700" fill="#222" text-anchor="middle">2 고르기</text>
+<text x="302" y="116" font-size="12" font-weight="400" fill="#555" text-anchor="middle">무엇부터 고칠까</text>
+<text x="302" y="148" font-size="13" font-weight="400" fill="#222" text-anchor="middle">평균 시간 × 횟수</text>
+<text x="302" y="170" font-size="13" font-weight="400" fill="#222" text-anchor="middle">rows_examined</text>
+<line x1="387" y1="129" x2="409" y2="129" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="412" y="64" width="168" height="130" rx="8" fill="#fde9d9" stroke="#888"/>
+<text x="496" y="92" font-size="15" font-weight="700" fill="#222" text-anchor="middle">3 원인 보기</text>
+<text x="496" y="116" font-size="12" font-weight="400" fill="#555" text-anchor="middle">왜 많이 읽는가</text>
+<text x="496" y="148" font-size="13" font-weight="400" fill="#222" text-anchor="middle">EXPLAIN</text>
+<text x="496" y="170" font-size="13" font-weight="400" fill="#222" text-anchor="middle">조건과 인덱스 비교</text>
+<line x1="581" y1="129" x2="603" y2="129" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="606" y="64" width="168" height="130" rx="8" fill="#dff0e2" stroke="#888"/>
+<text x="690" y="92" font-size="15" font-weight="700" fill="#222" text-anchor="middle">4 고치기</text>
+<text x="690" y="116" font-size="12" font-weight="400" fill="#555" text-anchor="middle">어떻게 덜 읽을까</text>
+<text x="690" y="148" font-size="13" font-weight="400" fill="#222" text-anchor="middle">쿼리 → 인덱스</text>
+<text x="690" y="170" font-size="13" font-weight="400" fill="#222" text-anchor="middle">→ 구조 순서로</text>
+<line x1="775" y1="129" x2="797" y2="129" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="800" y="64" width="168" height="130" rx="8" fill="#ece4f5" stroke="#888"/>
+<text x="884" y="92" font-size="15" font-weight="700" fill="#222" text-anchor="middle">5 확인</text>
+<text x="884" y="116" font-size="12" font-weight="400" fill="#555" text-anchor="middle">정말 나아졌나</text>
+<text x="884" y="148" font-size="13" font-weight="400" fill="#222" text-anchor="middle">같은 값으로 전후 비교</text>
+<text x="884" y="170" font-size="13" font-weight="400" fill="#222" text-anchor="middle">쓰기 쪽 영향</text>
+<path d="M884,196 L884,240 L108,240 L108,198" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="496" y="264" font-size="13" font-weight="400" fill="#222" text-anchor="middle">데이터가 쌓이면 다시 느려질 수 있으므로, 고친 뒤에도 로그를 계속 본다</text>
+</svg>
