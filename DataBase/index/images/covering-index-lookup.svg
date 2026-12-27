@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" font-family="-apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<rect width="940" height="470" fill="#fbfbf9"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c2410c"/></marker></defs>
+<text x="24" y="32" font-size="15" font-weight="700" fill="#222" text-anchor="start">SELECT * : 인덱스에 content가 없다</text>
+<text x="40" y="62" font-size="12" font-weight="400" fill="#222" text-anchor="start">세컨더리 인덱스 리프</text>
+<text x="560" y="62" font-size="12" font-weight="400" fill="#222" text-anchor="start">클러스터드 인덱스 리프 (행 전체)</text>
+<rect x="40" y="72" width="84" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="82.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">product_id</text>
+<rect x="124" y="72" width="90" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="169.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">created_at</text>
+<rect x="214" y="72" width="60" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="244.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">rating</text>
+<rect x="274" y="72" width="56" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="302.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">id</text>
+<rect x="40" y="100" width="84" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="82.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="124" y="100" width="90" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="169.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12-24</text>
+<rect x="214" y="100" width="60" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="244.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">5</text>
+<rect x="274" y="100" width="56" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="302.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">91</text>
+<rect x="40" y="128" width="84" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="82.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="124" y="128" width="90" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="169.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12-25</text>
+<rect x="214" y="128" width="60" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="244.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">2</text>
+<rect x="274" y="128" width="56" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="302.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">34</text>
+<rect x="40" y="156" width="84" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="82.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="124" y="156" width="90" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="169.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12-26</text>
+<rect x="214" y="156" width="60" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="244.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">4</text>
+<rect x="274" y="156" width="56" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="302.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">77</text>
+<rect x="560" y="72" width="50" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="585.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">id</text>
+<rect x="610" y="72" width="84" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="652.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">product_id</text>
+<rect x="694" y="72" width="60" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="724.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">rating</text>
+<rect x="754" y="72" width="110" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="809.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">content</text>
+<rect x="864" y="72" width="36" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="882.0" y="91" font-size="12" font-weight="700" fill="#222" text-anchor="middle">…</text>
+<rect x="560" y="100" width="50" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="585.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">34</text>
+<rect x="610" y="100" width="84" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="652.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="694" y="100" width="60" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="724.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">2</text>
+<rect x="754" y="100" width="110" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="809.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">포장이 아쉽다</text>
+<rect x="864" y="100" width="36" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="882.0" y="119" font-size="12" font-weight="400" fill="#222" text-anchor="middle">…</text>
+<rect x="560" y="128" width="50" height="28" fill="#fff" stroke="#aaa"/>
+<text x="585.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">58</text>
+<rect x="610" y="128" width="84" height="28" fill="#fff" stroke="#aaa"/>
+<text x="652.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">40</text>
+<rect x="694" y="128" width="60" height="28" fill="#fff" stroke="#aaa"/>
+<text x="724.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">5</text>
+<rect x="754" y="128" width="110" height="28" fill="#fff" stroke="#aaa"/>
+<text x="809.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">또 사고 싶다</text>
+<rect x="864" y="128" width="36" height="28" fill="#fff" stroke="#aaa"/>
+<text x="882.0" y="147" font-size="12" font-weight="400" fill="#222" text-anchor="middle">…</text>
+<rect x="560" y="156" width="50" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="585.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">77</text>
+<rect x="610" y="156" width="84" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="652.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="694" y="156" width="60" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="724.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">4</text>
+<rect x="754" y="156" width="110" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="809.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">색이 예쁘다</text>
+<rect x="864" y="156" width="36" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="882.0" y="175" font-size="12" font-weight="400" fill="#222" text-anchor="middle">…</text>
+<rect x="560" y="184" width="50" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="585.0" y="203" font-size="12" font-weight="400" fill="#222" text-anchor="middle">91</text>
+<rect x="610" y="184" width="84" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="652.0" y="203" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="694" y="184" width="60" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="724.0" y="203" font-size="12" font-weight="400" fill="#222" text-anchor="middle">5</text>
+<rect x="754" y="184" width="110" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="809.0" y="203" font-size="12" font-weight="400" fill="#222" text-anchor="middle">배송이 빠르다</text>
+<rect x="864" y="184" width="36" height="28" fill="#fde9d9" stroke="#aaa"/>
+<text x="882.0" y="203" font-size="12" font-weight="400" fill="#222" text-anchor="middle">…</text>
+<path d="M330,114 C430,114 450,198 556,198" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M330,142 C430,142 450,114 556,114" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<path d="M330,170 C430,170 450,170 556,170" fill="none" stroke="#c2410c" stroke-width="2" marker-end="url(#a)"/>
+<text x="443" y="92" font-size="12" font-weight="700" fill="#c2410c" text-anchor="middle">id로 다시 탐색 3번</text>
+<text x="40" y="240" font-size="13" font-weight="400" fill="#222" text-anchor="start">리뷰 3건을 찾고, 행마다 클러스터드 인덱스를 루트부터 다시 내려간다.</text>
+<line x1="24" y1="262" x2="916" y2="262" stroke="#ccc"/>
+<text x="24" y="294" font-size="15" font-weight="700" fill="#222" text-anchor="start">SELECT id, rating, created_at : 필요한 컬럼이 인덱스에 다 있다</text>
+<text x="40" y="324" font-size="12" font-weight="400" fill="#222" text-anchor="start">세컨더리 인덱스 리프</text>
+<rect x="40" y="334" width="84" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="82.0" y="353" font-size="12" font-weight="700" fill="#222" text-anchor="middle">product_id</text>
+<rect x="124" y="334" width="90" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="169.0" y="353" font-size="12" font-weight="700" fill="#222" text-anchor="middle">created_at</text>
+<rect x="214" y="334" width="60" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="244.0" y="353" font-size="12" font-weight="700" fill="#222" text-anchor="middle">rating</text>
+<rect x="274" y="334" width="56" height="28" fill="#e7e5df" stroke="#aaa"/>
+<text x="302.0" y="353" font-size="12" font-weight="700" fill="#222" text-anchor="middle">id</text>
+<rect x="40" y="362" width="84" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="82.0" y="381" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="124" y="362" width="90" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="169.0" y="381" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12-24</text>
+<rect x="214" y="362" width="60" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="244.0" y="381" font-size="12" font-weight="400" fill="#222" text-anchor="middle">5</text>
+<rect x="274" y="362" width="56" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="302.0" y="381" font-size="12" font-weight="400" fill="#222" text-anchor="middle">91</text>
+<rect x="40" y="390" width="84" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="82.0" y="409" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="124" y="390" width="90" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="169.0" y="409" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12-25</text>
+<rect x="214" y="390" width="60" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="244.0" y="409" font-size="12" font-weight="400" fill="#222" text-anchor="middle">2</text>
+<rect x="274" y="390" width="56" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="302.0" y="409" font-size="12" font-weight="400" fill="#222" text-anchor="middle">34</text>
+<rect x="40" y="418" width="84" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="82.0" y="437" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12</text>
+<rect x="124" y="418" width="90" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="169.0" y="437" font-size="12" font-weight="400" fill="#222" text-anchor="middle">12-26</text>
+<rect x="214" y="418" width="60" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="244.0" y="437" font-size="12" font-weight="400" fill="#222" text-anchor="middle">4</text>
+<rect x="274" y="418" width="56" height="28" fill="#dff0e2" stroke="#aaa"/>
+<text x="302.0" y="437" font-size="12" font-weight="400" fill="#222" text-anchor="middle">77</text>
+<rect x="560" y="348" width="340" height="84" fill="#f4f4f2" stroke="#aaa" stroke-dasharray="5 4"/>
+<text x="730" y="386" font-size="13" font-weight="400" fill="#777" text-anchor="middle">클러스터드 인덱스</text>
+<text x="730" y="408" font-size="13" font-weight="700" fill="#777" text-anchor="middle">읽지 않는다</text>
+<text x="445" y="396" font-size="13" font-weight="700" fill="#2f7a43" text-anchor="middle">여기서 끝</text>
+</svg>

@@ -98,6 +98,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [B+Tree](DataBase/index/b-plus-tree.md)
   - [클러스터드 인덱스와 세컨더리 인덱스](DataBase/index/clustered-vs-secondary.md)
   - [복합 인덱스와 컬럼 순서](DataBase/index/composite-index.md)
+  - [커버링 인덱스](DataBase/index/covering-index.md)
 
 ---
 
