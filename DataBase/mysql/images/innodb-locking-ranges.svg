@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 560" width="1040" height="560" role="img" aria-label="driver_id 인덱스 위에서 레코드 락, 갭 락, 넥스트 키 락이 덮는 범위" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1040" height="560" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+<text x="20" y="32" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">driver_id 인덱스의 값이 10, 20, 30일 때 각 락이 덮는 범위</text>
+<text x="20" y="80" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">레코드 락</text>
+<text x="20" y="101" font-size="12" font-weight="400" fill="#475569" text-anchor="start">인덱스의 값 하나</text>
+<line x1="270" y1="81" x2="930" y2="81" stroke="#94a3b8" stroke-width="1.6"/>
+<rect x="356" y="62" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="380" y="86" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="576" y="62" width="48" height="38" rx="6" fill="#fecaca" stroke="#b91c1c"/>
+<text x="600" y="86" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="796" y="62" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="820" y="86" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">30</text>
+<text x="600" y="124" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">20을 고치거나 지우지 못한다. 15와 25는 넣을 수 있다</text>
+<text x="20" y="182" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">갭 락</text>
+<text x="20" y="203" font-size="12" font-weight="400" fill="#475569" text-anchor="start">값과 값 사이의 빈 구간</text>
+<rect x="404" y="166" width="172" height="34" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-dasharray="5 4"/>
+<line x1="270" y1="183" x2="930" y2="183" stroke="#94a3b8" stroke-width="1.6"/>
+<rect x="356" y="164" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="380" y="188" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="576" y="164" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="600" y="188" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="796" y="164" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="820" y="188" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">30</text>
+<text x="600" y="226" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">11~19를 넣지 못한다. 10과 20은 고칠 수 있다</text>
+<text x="20" y="284" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">넥스트 키 락</text>
+<text x="20" y="305" font-size="12" font-weight="400" fill="#475569" text-anchor="start">레코드 + 바로 앞의 갭</text>
+<rect x="404" y="268" width="172" height="34" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-dasharray="5 4"/>
+<line x1="270" y1="285" x2="930" y2="285" stroke="#94a3b8" stroke-width="1.6"/>
+<rect x="356" y="266" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="380" y="290" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="576" y="266" width="48" height="38" rx="6" fill="#fecaca" stroke="#b91c1c"/>
+<text x="600" y="290" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="796" y="266" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="820" y="290" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">30</text>
+<text x="600" y="328" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">11~19를 넣지 못하고, 20도 고치지 못한다</text>
+<rect x="10" y="356" width="1020" height="112" rx="6" fill="#f8fafc" stroke="#334155"/>
+<text x="20" y="400" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">실제로 걸리는 락</text>
+<text x="20" y="421" font-size="12" font-weight="400" fill="#475569" text-anchor="start">WHERE driver_id = 20 FOR UPDATE</text>
+<rect x="404" y="384" width="172" height="34" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-dasharray="5 4"/>
+<rect x="624" y="384" width="172" height="34" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-dasharray="5 4"/>
+<line x1="270" y1="401" x2="930" y2="401" stroke="#94a3b8" stroke-width="1.6"/>
+<rect x="356" y="382" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="380" y="406" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">10</text>
+<rect x="576" y="382" width="48" height="38" rx="6" fill="#fecaca" stroke="#b91c1c"/>
+<text x="600" y="406" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">20</text>
+<rect x="796" y="382" width="48" height="38" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="820" y="406" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">30</text>
+<text x="600" y="444" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="middle">20에 넥스트 키 락 + 그 뒤에 갭 락. 11~29를 넣지 못한다</text>
+<rect x="270" y="496" width="30" height="22" rx="6" fill="#fecaca" stroke="#b91c1c"/>
+<text x="310" y="512" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">잠긴 레코드</text>
+<rect x="430" y="496" width="30" height="22" rx="6" fill="#fed7aa" stroke="#ea580c" stroke-dasharray="5 4"/>
+<text x="470" y="512" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">잠긴 빈 구간 (INSERT를 막는다)</text>
+<rect x="720" y="496" width="30" height="22" rx="6" fill="#ffffff" stroke="#64748b"/>
+<text x="760" y="512" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">잠기지 않은 레코드</text>
+</svg>

@@ -104,6 +104,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [슬로우 쿼리를 찾아 고치는 과정](DataBase/query-tuning/slow-query-tuning.md)
 - MySQL
   - [MySQL 아키텍처](DataBase/mysql/mysql-architecture.md)
+  - [MySQL 8.0 InnoDB 락: 레코드 락, 갭 락, 넥스트 키 락](DataBase/mysql/innodb-locking.md)
 
 ---
 
