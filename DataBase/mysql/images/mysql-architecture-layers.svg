@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 600" width="1040" height="600" role="img" aria-label="MySQL의 두 층: MySQL 엔진과 스토리지 엔진" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1040" height="600" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+<rect x="20" y="20" width="1000" height="46" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="520.0" y="48.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">클라이언트 (API 서버의 커넥션 풀)</text>
+<rect x="20" y="84" width="1000" height="206" rx="6" fill="#eff6ff" stroke="#94a3b8"/>
+<line x1="131" y1="66" x2="131" y2="120" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="250" y="108" font-size="12" font-weight="400" fill="#475569" text-anchor="start">(연결 하나에 스레드 하나)</text>
+<text x="146" y="108" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">MySQL 엔진</text>
+<text x="1004" y="108" font-size="12" font-weight="400" fill="#475569" text-anchor="end">SQL을 해석하고 처리 방법을 정한다</text>
+<rect x="36" y="122" width="190" height="62" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="131.0" y="149.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">연결 처리</text>
+<text x="131.0" y="168.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">인증, 권한 확인</text>
+<rect x="250" y="122" width="190" height="62" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="345.0" y="149.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">파서</text>
+<text x="345.0" y="168.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">문법 확인</text>
+<rect x="464" y="122" width="230" height="62" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="579.0" y="149.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">옵티마이저</text>
+<text x="579.0" y="168.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">인덱스, 조인 순서 선택</text>
+<rect x="718" y="122" width="286" height="62" rx="6" fill="#dbeafe" stroke="#94a3b8"/>
+<text x="861.0" y="149.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">실행기</text>
+<text x="861.0" y="168.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">행을 요청하고, 거르고, 정렬</text>
+<line x1="226" y1="153" x2="248" y2="153" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="440" y1="153" x2="462" y2="153" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="694" y1="153" x2="716" y2="153" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<rect x="36" y="212" width="404" height="62" rx="6" fill="#fef9c3" stroke="#94a3b8"/>
+<text x="238.0" y="239.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">세션 메모리</text>
+<text x="238.0" y="258.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">정렬 버퍼, 조인 버퍼 (연결마다 따로)</text>
+<rect x="464" y="212" width="230" height="62" rx="6" fill="#ffedd5" stroke="#94a3b8"/>
+<text x="579.0" y="239.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">바이너리 로그 기록</text>
+<text x="579.0" y="258.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">커밋한 변경을 순서대로</text>
+<line x1="861" y1="184" x2="861" y2="322" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="20" y="304" width="1000" height="34" rx="6" fill="#e2e8f0" stroke="#94a3b8"/>
+<text x="36" y="327" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">핸들러 API</text>
+<text x="470" y="326" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">&quot;첫 행을 달라&quot;, &quot;다음 행을 달라&quot;, &quot;이 행을 고쳐라&quot;</text>
+<rect x="20" y="352" width="1000" height="134" rx="6" fill="#f0fdf4" stroke="#94a3b8"/>
+<text x="36" y="376" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">스토리지 엔진 (InnoDB)</text>
+<text x="694" y="376" font-size="12" font-weight="400" fill="#475569" text-anchor="end">실제로 읽고, 쓰고, 잠그고, 복구한다</text>
+<line x1="861" y1="338" x2="861" y2="392" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="718" y="396" width="286" height="72" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="861.0" y="428.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">버퍼 풀</text>
+<text x="861.0" y="447.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">데이터와 인덱스 페이지를 메모리에 보관</text>
+<rect x="464" y="396" width="230" height="72" rx="6" fill="#ffedd5" stroke="#94a3b8"/>
+<text x="579.0" y="428.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">로그 버퍼</text>
+<text x="579.0" y="447.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">redo log를 잠시 모음</text>
+<rect x="250" y="396" width="190" height="72" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="345.0" y="428.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">undo log</text>
+<text x="345.0" y="447.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">이전 값 보관</text>
+<rect x="36" y="396" width="190" height="72" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="131.0" y="428.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">잠금, 트랜잭션</text>
+<text x="131.0" y="447.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">행 단위 잠금, MVCC</text>
+<rect x="20" y="514" width="1000" height="70" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="36" y="554" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">디스크</text>
+<rect x="718" y="526" width="286" height="46" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<text x="861.0" y="554.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">데이터 파일 (.ibd)</text>
+<rect x="464" y="526" width="230" height="46" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<text x="579.0" y="554.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">redo log 파일</text>
+<rect x="250" y="526" width="190" height="46" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<text x="345.0" y="554.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">binlog 파일</text>
+<line x1="861" y1="468" x2="861" y2="524" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="579" y1="468" x2="579" y2="524" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<path d="M464 256 L452 256 L452 500 L345 500 L345 524" fill="none" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#r)"/>
+</svg>

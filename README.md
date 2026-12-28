@@ -102,6 +102,8 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - 쿼리 튜닝
   - [EXPLAIN으로 실행 계획 읽기](DataBase/query-tuning/explain.md)
   - [슬로우 쿼리를 찾아 고치는 과정](DataBase/query-tuning/slow-query-tuning.md)
+- MySQL
+  - [MySQL 아키텍처](DataBase/mysql/mysql-architecture.md)
 
 ---
 
