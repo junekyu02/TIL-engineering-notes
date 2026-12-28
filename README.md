@@ -105,6 +105,8 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - MySQL
   - [MySQL 아키텍처](DataBase/mysql/mysql-architecture.md)
   - [MySQL 8.0 InnoDB 락: 레코드 락, 갭 락, 넥스트 키 락](DataBase/mysql/innodb-locking.md)
+- PostgreSQL
+  - [MySQL과 PostgreSQL 비교](DataBase/postgresql/mysql-vs-postgresql.md)
 
 ---
 

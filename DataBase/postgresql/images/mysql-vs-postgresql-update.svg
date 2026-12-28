@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" width="1040" height="500" role="img" aria-label="같은 UPDATE 한 번에 InnoDB와 PostgreSQL에서 바뀌는 곳" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1040" height="500" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker><marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b91c1c"/></marker></defs>
+<text x="20" y="30" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">UPDATE member SET last_login = &#x27;12-29&#x27; WHERE id = 7</text>
+<text x="20" y="52" font-size="13" font-weight="400" fill="#475569" text-anchor="start">인덱스 세 개: 기본 키 id, email, last_login</text>
+<rect x="20" y="70" width="490" height="370" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="36" y="96" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">MySQL (InnoDB)</text>
+<text x="494" y="96" font-size="12" font-weight="400" fill="#475569" text-anchor="end">행은 기본 키 인덱스 안에 있다</text>
+<rect x="36" y="116" width="142" height="66" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<text x="107.0" y="145.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">email 인덱스</text>
+<text x="107.0" y="164.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">그대로</text>
+<rect x="194" y="116" width="142" height="66" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="265.0" y="145.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">last_login 인덱스</text>
+<text x="265.0" y="164.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">새 값으로 교체</text>
+<rect x="36" y="236" width="300" height="84" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="186" y="260" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">기본 키 인덱스 (행 저장)</text>
+<text x="186" y="283" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">id 7 | a@example.com | 12-29</text>
+<text x="186" y="304" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">같은 자리에서 고침</text>
+<rect x="364" y="236" width="130" height="84" rx="6" fill="#dcfce7" stroke="#94a3b8"/>
+<text x="429.0" y="274.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">undo log</text>
+<text x="429.0" y="293.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">이전 값 12-01</text>
+<line x1="336" y1="278" x2="362" y2="278" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="107" y1="182" x2="107" y2="234" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="265" y1="182" x2="265" y2="234" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="120" y="212" font-size="12" font-weight="400" fill="#475569" text-anchor="start">기본 키 값으로 찾아감</text>
+<text x="265" y="364" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">고치는 곳: 행 + 바뀐 컬럼의 인덱스</text>
+<text x="265" y="390" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">이전 버전은 undo log에서 purge가 치운다</text>
+<rect x="530" y="70" width="490" height="370" rx="6" fill="#f8fafc" stroke="#94a3b8"/>
+<text x="546" y="96" font-size="16" font-weight="700" fill="#0f172a" text-anchor="start">PostgreSQL</text>
+<text x="1004" y="96" font-size="12" font-weight="400" fill="#475569" text-anchor="end">행은 힙에 따로 있다</text>
+<rect x="546" y="116" width="142" height="66" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="617.0" y="145.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">기본 키 인덱스</text>
+<text x="617.0" y="164.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">항목 추가</text>
+<rect x="704" y="116" width="142" height="66" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="775.0" y="145.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">email 인덱스</text>
+<text x="775.0" y="164.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">항목 추가</text>
+<rect x="862" y="116" width="142" height="66" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="933.0" y="145.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">last_login 인덱스</text>
+<text x="933.0" y="164.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">항목 추가</text>
+<rect x="546" y="226" width="458" height="110" rx="6" fill="#eff6ff" stroke="#94a3b8"/>
+<text x="560" y="247" font-size="13" font-weight="700" fill="#0f172a" text-anchor="start">힙 (테이블)</text>
+<rect x="560" y="256" width="200" height="68" rx="6" fill="#ffffff" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="660.0" y="286.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">이전 버전</text>
+<text x="660.0" y="305.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">id 7 | a@example.com | 12-01</text>
+<rect x="790" y="256" width="200" height="68" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="890.0" y="286.0" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">새 버전</text>
+<text x="890.0" y="305.0" font-size="12" font-weight="400" fill="#475569" text-anchor="middle">id 7 | a@example.com | 12-29</text>
+<line x1="762" y1="290" x2="788" y2="290" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="617" y1="182" x2="890" y2="254" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="775" y1="182" x2="890" y2="254" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<line x1="933" y1="182" x2="910" y2="254" stroke="#334155" stroke-width="1.6" marker-end="url(#a)"/>
+<text x="775" y="364" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">고치는 곳: 새 버전 + 모든 인덱스</text>
+<text x="775" y="390" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">이전 버전은 테이블에 남고 VACUUM이 치운다</text>
+<text x="775" y="414" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">인덱스에 없는 컬럼만 바꾸면 인덱스 추가를 건너뛸 수 있다</text>
+<rect x="20" y="460" width="26" height="20" rx="6" fill="#fef9c3" stroke="#ca8a04"/>
+<text x="54" y="475" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start">이번 UPDATE로 쓰는 곳</text>
+</svg>
