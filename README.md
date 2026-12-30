@@ -71,6 +71,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
   - [@ExceptionHandler로 예외 처리하기](Frameworks/spring/mvc/exception-handler.md)
   - [스프링의 커넥션 풀과 HikariCP 설정](Frameworks/spring/data-access/hikaricp.md)
   - [QueryDSL](Frameworks/spring/data-access/querydsl.md)
+  - [@Transactional의 동작 원리](Frameworks/spring/transaction/transactional-internals.md)
 
 ---
 
