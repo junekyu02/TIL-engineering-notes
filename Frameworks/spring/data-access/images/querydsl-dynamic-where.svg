@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 430" width="1040" height="430" role="img" aria-label="값이 없는 조건은 null이 되어 WHERE에서 빠진다" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect width="1040" height="430" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<text x="130" y="34" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">요청으로 온 조건</text>
+<text x="500" y="34" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">조건 메서드가 돌려주는 것</text>
+<text x="880" y="34" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">만들어진 WHERE</text>
+<rect x="20" y="54" width="220" height="160" rx="6" fill="#eff6ff" stroke="#94a3b8" />
+<rect x="300" y="54" width="400" height="160" rx="6" fill="#f8fafc" stroke="#94a3b8" />
+<rect x="760" y="54" width="260" height="160" rx="6" fill="#f0fdf4" stroke="#94a3b8" />
+<text x="34" y="92" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">status: CONFIRMED</text>
+<line x1="240" y1="87" x2="314" y2="87" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<rect x="316" y="70" width="368" height="34" rx="6" fill="#dbeafe" stroke="#94a3b8" />
+<text x="330" y="92" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">statusEq()</text>
+<text x="670" y="92" font-size="13" font-family="Menlo, Consolas, monospace" fill="#1d4ed8" text-anchor="end">status = ?</text>
+<line x1="684" y1="87" x2="758" y2="87" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<text x="34" y="138" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">from: 2027-01-01</text>
+<line x1="240" y1="133" x2="314" y2="133" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<rect x="316" y="116" width="368" height="34" rx="6" fill="#dbeafe" stroke="#94a3b8" />
+<text x="330" y="138" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">checkInFrom()</text>
+<text x="670" y="138" font-size="13" font-family="Menlo, Consolas, monospace" fill="#1d4ed8" text-anchor="end">checkIn &gt;= ?</text>
+<line x1="684" y1="133" x2="758" y2="133" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<text x="34" y="184" font-size="13" font-family="Menlo, Consolas, monospace" fill="#94a3b8" text-anchor="start">guestName: 없음</text>
+<line x1="240" y1="179" x2="314" y2="179" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<rect x="316" y="162" width="368" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="330" y="184" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">guestNameEq()</text>
+<text x="670" y="184" font-size="13" font-family="Menlo, Consolas, monospace" fill="#b91c1c" text-anchor="end">null</text>
+<text x="722" y="184" font-size="12" font-weight="400" fill="#b91c1c" text-anchor="middle">건너뜀</text>
+<text x="776" y="92" font-size="14" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">where status = ?</text>
+<text x="776" y="120" font-size="14" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">  and checkIn &gt;= ?</text>
+<text x="776" y="194" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">조건 두 개짜리 쿼리</text>
+<rect x="20" y="244" width="220" height="160" rx="6" fill="#eff6ff" stroke="#94a3b8" />
+<rect x="300" y="244" width="400" height="160" rx="6" fill="#f8fafc" stroke="#94a3b8" />
+<rect x="760" y="244" width="260" height="160" rx="6" fill="#f0fdf4" stroke="#94a3b8" />
+<text x="34" y="282" font-size="13" font-family="Menlo, Consolas, monospace" fill="#94a3b8" text-anchor="start">status: 없음</text>
+<line x1="240" y1="277" x2="314" y2="277" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<rect x="316" y="260" width="368" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="330" y="282" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">statusEq()</text>
+<text x="670" y="282" font-size="13" font-family="Menlo, Consolas, monospace" fill="#b91c1c" text-anchor="end">null</text>
+<text x="722" y="282" font-size="12" font-weight="400" fill="#b91c1c" text-anchor="middle">건너뜀</text>
+<text x="34" y="328" font-size="13" font-family="Menlo, Consolas, monospace" fill="#94a3b8" text-anchor="start">from: 없음</text>
+<line x1="240" y1="323" x2="314" y2="323" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<rect x="316" y="306" width="368" height="34" rx="6" fill="#f1f5f9" stroke="#94a3b8" stroke-dasharray="5 4"/>
+<text x="330" y="328" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">checkInFrom()</text>
+<text x="670" y="328" font-size="13" font-family="Menlo, Consolas, monospace" fill="#b91c1c" text-anchor="end">null</text>
+<text x="722" y="328" font-size="12" font-weight="400" fill="#b91c1c" text-anchor="middle">건너뜀</text>
+<text x="34" y="374" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">guestName: 김하늘</text>
+<line x1="240" y1="369" x2="314" y2="369" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<rect x="316" y="352" width="368" height="34" rx="6" fill="#dbeafe" stroke="#94a3b8" />
+<text x="330" y="374" font-size="13" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">guestNameEq()</text>
+<text x="670" y="374" font-size="13" font-family="Menlo, Consolas, monospace" fill="#1d4ed8" text-anchor="end">guestName = ?</text>
+<line x1="684" y1="369" x2="758" y2="369" stroke="#334155" stroke-width="1.6" marker-end="url(#a)" />
+<text x="776" y="282" font-size="14" font-family="Menlo, Consolas, monospace" fill="#0f172a" text-anchor="start">where guestName = ?</text>
+<text x="776" y="384" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">조건 한 개짜리 쿼리</text>
+</svg>
