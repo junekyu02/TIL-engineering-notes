@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="m" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#334155"/></marker><marker id="r" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#b91c1c"/></marker></defs>
+<rect width="980" height="560" fill="#ffffff"/>
+<text x="490.0" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">강의 12번을 조회한 뒤 강사 이름을 처음 꺼낼 때: 프록시가 초기화되는 순서</text>
+<rect x="35" y="48" width="170" height="34" rx="8" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+<text x="120" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">서비스 코드</text>
+<line x1="120" y1="82" x2="120" y2="540" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<rect x="315" y="48" width="170" height="34" rx="8" fill="#f8fafc" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="400" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7c3aed">Instructor 프록시</text>
+<line x1="400" y1="82" x2="400" y2="540" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<rect x="565" y="48" width="170" height="34" rx="8" fill="#f8fafc" stroke="#0369a1" stroke-width="1.5"/>
+<text x="650" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0369a1">영속성 컨텍스트</text>
+<line x1="650" y1="82" x2="650" y2="540" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<rect x="795" y="48" width="170" height="34" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+<text x="880" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">DB</text>
+<line x1="880" y1="82" x2="880" y2="540" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+<line x1="120" y1="122" x2="880" y2="122" stroke="#b91c1c" stroke-width="1.6" marker-end="url(#r)"/>
+<text x="500.0" y="114" text-anchor="middle" font-size="12.5" fill="#b91c1c" font-weight="700">① lectureRepository.findById(12L)  →  SELECT ... FROM lecture WHERE id = 12</text>
+<line x1="880" y1="158" x2="120" y2="158" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+<text x="500.0" y="150" text-anchor="middle" font-size="12.5" fill="#334155" >강의 행 (instructor_id = 3). 강사 테이블은 읽지 않음</text>
+<rect x="275.0" y="187.0" width="250" height="26" rx="6" fill="#f5f3ff" stroke="#7c3aed"/>
+<text x="400" y="204.5" text-anchor="middle" font-size="12.5" fill="#4c1d95">② 프록시 생성: id = 3, target = null</text>
+<line x1="120" y1="236" x2="273" y2="236" stroke="#334155" stroke-width="1.6" marker-end="url(#m)"/>
+<text x="196.5" y="228" text-anchor="middle" font-size="12.5" fill="#334155" >lecture.getInstructor()</text>
+<text x="196.5" y="253" text-anchor="middle" font-size="12" fill="#64748b">프록시를 돌려받음. 쿼리 없음</text>
+<line x1="120" y1="300" x2="400" y2="300" stroke="#334155" stroke-width="1.6" marker-end="url(#m)"/>
+<text x="260.0" y="292" text-anchor="middle" font-size="12.5" fill="#334155" >③ instructor.getName()</text>
+<line x1="400" y1="336" x2="650" y2="336" stroke="#334155" stroke-width="1.6" marker-end="url(#m)"/>
+<text x="525.0" y="328" text-anchor="middle" font-size="12.5" fill="#334155" >④ 초기화 요청 (id = 3)</text>
+<line x1="650" y1="372" x2="880" y2="372" stroke="#b91c1c" stroke-width="1.6" marker-end="url(#r)"/>
+<text x="765.0" y="364" text-anchor="middle" font-size="12.5" fill="#b91c1c" font-weight="700">⑤ SELECT ... FROM instructor WHERE id = 3</text>
+<line x1="880" y1="408" x2="650" y2="408" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+<text x="765.0" y="400" text-anchor="middle" font-size="12.5" fill="#334155" >강사 행</text>
+<rect x="360.0" y="431.0" width="330" height="26" rx="6" fill="#e0f2fe" stroke="#0369a1"/>
+<text x="525.0" y="448.5" text-anchor="middle" font-size="12.5" fill="#0c4a6e">⑥ 실제 Instructor 엔티티를 만들어 target에 연결</text>
+<line x1="400" y1="486" x2="120" y2="486" stroke="#334155" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#m)"/>
+<text x="260.0" y="478" text-anchor="middle" font-size="12.5" fill="#334155" >⑦ target.getName() 결과 "박서연"</text>
+<rect x="110.0" y="513.0" width="360" height="26" rx="6" fill="#f1f5f9" stroke="#94a3b8"/>
+<text x="290" y="530.5" text-anchor="middle" font-size="12.5" fill="#0f172a">⑧ 이후의 호출은 target으로 바로 넘김. 쿼리 없음</text>
+</svg>
