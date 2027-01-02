@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 560" width="1080" height="560" role="img" aria-label="save() 호출이 지나는 여섯 층" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="1080" height="560" fill="#ffffff"/>
+<text x="20" y="28" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >층</text>
+<text x="400" y="28" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >하는 일</text>
+<text x="730" y="28" font-size="14" font-weight="700" fill="#0f172a" text-anchor="start" >이 층에서 보이는 모습</text>
+<rect x="20" y="44" width="1040" height="58" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="38" y="70" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >내 서비스 코드</text>
+<text x="38" y="90" font-size="12" font-weight="400" fill="#475569" text-anchor="start" >직접 작성</text>
+<text x="400" y="79" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" >업무 규칙</text>
+<text x="730" y="79" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start" style="font-family:ui-monospace,Menlo,monospace">reviewRepository.save(review)</text>
+<line x1="200" y1="104" x2="200" y2="125" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="128" width="1040" height="58" rx="7" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5"/>
+<text x="38" y="154" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >Spring Data JPA</text>
+<text x="38" y="174" font-size="12" font-weight="400" fill="#475569" text-anchor="start" >라이브러리</text>
+<text x="400" y="163" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" >리포지토리 구현체를 만들어 줌</text>
+<text x="730" y="163" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start" style="font-family:ui-monospace,Menlo,monospace">em.persist(review)</text>
+<line x1="200" y1="188" x2="200" y2="209" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="212" width="1040" height="58" rx="7" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+<text x="38" y="238" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >JPA</text>
+<text x="38" y="258" font-size="12" font-weight="400" fill="#475569" text-anchor="start" >명세 (인터페이스)</text>
+<text x="400" y="247" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" >메서드와 애너테이션의 약속</text>
+<text x="730" y="247" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start" style="font-family:ui-monospace,Menlo,monospace">EntityManager.persist(Object)</text>
+<line x1="200" y1="272" x2="200" y2="293" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="296" width="1040" height="58" rx="7" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5"/>
+<text x="38" y="322" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >Hibernate</text>
+<text x="38" y="342" font-size="12" font-weight="400" fill="#475569" text-anchor="start" >JPA 구현체</text>
+<text x="400" y="331" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" >엔티티를 관리하고 SQL을 만듦</text>
+<text x="730" y="331" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start" style="font-family:ui-monospace,Menlo,monospace">insert into review (...) values (?, ?, ?)</text>
+<line x1="200" y1="356" x2="200" y2="377" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="380" width="1040" height="58" rx="7" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+<text x="38" y="406" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >JDBC</text>
+<text x="38" y="426" font-size="12" font-weight="400" fill="#475569" text-anchor="start" >자바 표준 (인터페이스)</text>
+<text x="400" y="415" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" >SQL을 보내는 방법의 약속</text>
+<text x="730" y="415" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start" style="font-family:ui-monospace,Menlo,monospace">PreparedStatement.executeUpdate()</text>
+<line x1="200" y1="440" x2="200" y2="461" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="20" y="464" width="1040" height="58" rx="7" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="38" y="490" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start" >MySQL Connector/J</text>
+<text x="38" y="510" font-size="12" font-weight="400" fill="#475569" text-anchor="start" >JDBC 드라이버</text>
+<text x="400" y="499" font-size="13" font-weight="400" fill="#0f172a" text-anchor="start" >DB의 통신 규약으로 바꿔 전송</text>
+<text x="730" y="499" font-size="12.5" font-weight="400" fill="#0f172a" text-anchor="start" >TCP 3306으로 나가는 패킷</text>
+</svg>
