@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 400" width="1080" height="400" role="img" aria-label="트랜잭션의 시작, 실행, 끝에 걸리는 속성" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="1080" height="400" fill="#ffffff"/>
+<rect x="20" y="24" width="320" height="64" rx="7" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" />
+<text x="180" y="50" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">1. 시작</text>
+<text x="180" y="72" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">커넥션을 준비한다</text>
+<line x1="342" y1="56" x2="377" y2="56" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="180" y1="88" x2="180" y2="112" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="380" y="24" width="320" height="64" rx="7" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" />
+<text x="540" y="50" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">2. 실행</text>
+<text x="540" y="72" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">메서드 안의 쿼리가 나간다</text>
+<line x1="702" y1="56" x2="737" y2="56" stroke="#334155" stroke-width="1.8" marker-end="url(#a)"/>
+<line x1="540" y1="88" x2="540" y2="222" stroke="#16a34a" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="740" y="24" width="320" height="64" rx="7" fill="#fff7ed" stroke="#ea580c" stroke-width="1.5" />
+<text x="900" y="50" font-size="16" font-weight="700" fill="#0f172a" text-anchor="middle">3. 끝</text>
+<text x="900" y="72" font-size="12.5" font-weight="400" fill="#475569" text-anchor="middle">커밋할지 롤백할지 정한다</text>
+<line x1="900" y1="88" x2="900" y2="112" stroke="#ea580c" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="20" y="112" width="320" height="92" rx="7" fill="#fff" stroke="#3b82f6" stroke-width="1.5" />
+<text x="180" y="137" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">isolation</text>
+<text x="180" y="161" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">커넥션의 격리 수준을 바꾸고</text>
+<text x="180" y="181" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">원래 값은 적어 둠</text>
+<rect x="20" y="222" width="680" height="92" rx="7" fill="#fff" stroke="#16a34a" stroke-width="1.5" />
+<text x="360" y="247" font-size="14" font-weight="700" fill="#15803d" text-anchor="middle">readOnly</text>
+<text x="180" y="271" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">커넥션에 읽기 전용 표시</text>
+<text x="180" y="291" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">Hibernate의 자동 플러시 끄기</text>
+<text x="540" y="271" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">수정 쿼리는 MySQL 드라이버가 거절</text>
+<text x="540" y="291" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">엔티티의 변경은 DB로 나가지 않음</text>
+<rect x="740" y="112" width="320" height="202" rx="7" fill="#fff" stroke="#ea580c" stroke-width="1.5" />
+<text x="900" y="137" font-size="14" font-weight="700" fill="#c2410c" text-anchor="middle">rollbackFor / noRollbackFor</text>
+<text x="900" y="166" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">예외 없이 끝남 → 커밋</text>
+<text x="900" y="194" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">RuntimeException, Error → 롤백</text>
+<text x="900" y="222" font-size="13" font-weight="700" fill="#b91c1c" text-anchor="middle">체크 예외 → 커밋</text>
+<line x1="765" y1="240" x2="1035" y2="240" stroke="#cbd5e1"/>
+<text x="900" y="264" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">규칙을 적으면 예외의 종류별로</text>
+<text x="900" y="284" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">이 기본값을 바꿈</text>
+<rect x="20" y="336" width="1040" height="42" rx="7" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" />
+<text x="540" y="362" font-size="13" font-weight="400" fill="#0f172a" text-anchor="middle">커넥션 반납 전: 격리 수준과 읽기 전용 표시를 원래대로 되돌림</text>
+</svg>
