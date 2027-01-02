@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 440" width="1080" height="440" role="img" aria-label="영속성 컨텍스트 안의 1차 캐시, 스냅샷, 쓰기 대기열과 조회 두 번의 흐름" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="13" fill="#0f172a">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker></defs>
+<rect width="1080" height="440" fill="#ffffff"/>
+<rect x="20" y="70" width="210" height="300" rx="7" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+<text x="125" y="98" font-size="15" font-weight="700" text-anchor="middle">서비스 코드</text>
+<text x="125" y="160" text-anchor="middle">1. find(7)</text>
+<text x="125" y="226" text-anchor="middle">2. find(7) 다시</text>
+<text x="125" y="322" text-anchor="middle">3. changeStatus(배송중)</text>
+<rect x="330" y="30" width="470" height="380" rx="7" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+<text x="565" y="56" font-size="15" font-weight="700" text-anchor="middle">영속성 컨텍스트</text>
+<rect x="350" y="74" width="430" height="182" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<text x="366" y="98" font-weight="700">1차 캐시</text>
+<text x="366" y="126" font-size="12" fill="#475569">id</text><text x="440" y="126" font-size="12" fill="#475569">엔티티 (지금 값)</text><text x="620" y="126" font-size="12" fill="#475569">스냅샷 (읽은 때의 값)</text>
+<line x1="362" y1="136" x2="768" y2="136" stroke="#cbd5e1"/>
+<text x="366" y="164">Parcel 7</text><text x="440" y="164" font-weight="700" fill="#b91c1c">상태 = 배송중</text><text x="620" y="164">상태 = 접수</text>
+<text x="366" y="196">Parcel 8</text><text x="440" y="196">상태 = 접수</text><text x="620" y="196">상태 = 접수</text>
+<text x="366" y="236" font-size="12" fill="#475569">id로 찾고, 있으면 같은 객체를 돌려줌</text>
+<rect x="350" y="280" width="430" height="110" rx="6" fill="#ffffff" stroke="#94a3b8"/>
+<text x="366" y="304" font-weight="700">쓰기 대기열</text>
+<text x="366" y="334">엔티티와 스냅샷이 다른 Parcel 7을 찾아</text>
+<text x="366" y="356">UPDATE를 만들어 둠</text>
+<text x="366" y="380" font-size="12" fill="#475569">플러시할 때 일어나는 일</text>
+<rect x="900" y="70" width="160" height="300" rx="7" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+<text x="980" y="98" font-size="15" font-weight="700" text-anchor="middle">DB</text>
+<g stroke="#334155" stroke-width="1.8" fill="none">
+<line x1="230" y1="155" x2="346" y2="155" marker-end="url(#a)"/>
+<line x1="230" y1="221" x2="346" y2="221" marker-end="url(#a)"/>
+<path d="M230 317 H300 V168 H346" marker-end="url(#a)"/>
+<line x1="780" y1="155" x2="896" y2="155" marker-end="url(#a)"/>
+<line x1="780" y1="335" x2="896" y2="335" marker-end="url(#a)"/>
+</g>
+<g font-size="12" text-anchor="middle">
+<text x="849" y="146" font-weight="700">1. SELECT</text>
+<text x="849" y="222" fill="#15803d" font-weight="700">2. 쿼리 없음</text>
+<text x="849" y="326" font-weight="700">4. UPDATE</text>
+<text x="980" y="340">커밋 직전에 도착</text>
+<text x="980" y="160">Parcel 7 조회</text>
+</g>
+</svg>
