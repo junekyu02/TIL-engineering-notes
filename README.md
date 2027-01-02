@@ -77,6 +77,7 @@ CS와 기술에 대한 이해가 있으면 더 질 좋은 코드를 설계할 �
 - JPA
   - [Hibernate와 Spring Data JPA](Frameworks/jpa/hibernate-spring-data-jpa.md)
   - [영속성 컨텍스트](Frameworks/jpa/persistence-context.md)
+  - [변경 감지와 병합](Frameworks/jpa/dirty-checking.md)
 
 ---
 
